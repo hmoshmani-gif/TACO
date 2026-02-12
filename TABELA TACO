@@ -1,0 +1,4181 @@
+[
+  {
+    "DESCRICAO": "Arroz, integral, cozido",
+    "ENERGIA": 124,
+    "PROTEINA": "2,6",
+    "LIPIDEOS": 1,
+    "CARBOIDRATO": "25,8"
+  },
+  {
+    "DESCRICAO": "Arroz, integral, cru",
+    "ENERGIA": 360,
+    "PROTEINA": "7,3",
+    "LIPIDEOS": "1,9",
+    "CARBOIDRATO": "77,5"
+  },
+  {
+    "DESCRICAO": "Arroz, tipo 1, cozido",
+    "ENERGIA": 128,
+    "PROTEINA": "2,5",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "28,1"
+  },
+  {
+    "DESCRICAO": "Arroz, tipo 1, cru",
+    "ENERGIA": 358,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "78,8"
+  },
+  {
+    "DESCRICAO": "Arroz, tipo 2, cozido",
+    "ENERGIA": 130,
+    "PROTEINA": "2,6",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "28,2"
+  },
+  {
+    "DESCRICAO": "Arroz, tipo 2, cru",
+    "ENERGIA": 358,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "78,9"
+  },
+  {
+    "DESCRICAO": "Aveia, flocos, crua",
+    "ENERGIA": 394,
+    "PROTEINA": "13,9",
+    "LIPIDEOS": "8,5",
+    "CARBOIDRATO": "66,6"
+  },
+  {
+    "DESCRICAO": "Biscoito, doce, maisena",
+    "ENERGIA": 443,
+    "PROTEINA": "8,1",
+    "LIPIDEOS": 12,
+    "CARBOIDRATO": "75,2"
+  },
+  {
+    "DESCRICAO": "Biscoito, doce, recheado com chocolate",
+    "ENERGIA": 472,
+    "PROTEINA": "6,4",
+    "LIPIDEOS": "19,6",
+    "CARBOIDRATO": "70,5"
+  },
+  {
+    "DESCRICAO": "Biscoito, doce, recheado com morango",
+    "ENERGIA": 471,
+    "PROTEINA": "5,7",
+    "LIPIDEOS": "19,6",
+    "CARBOIDRATO": 71
+  },
+  {
+    "DESCRICAO": "Biscoito, doce, wafer, recheado de chocolate",
+    "ENERGIA": 502,
+    "PROTEINA": "5,6",
+    "LIPIDEOS": "24,7",
+    "CARBOIDRATO": "67,5"
+  },
+  {
+    "DESCRICAO": "Biscoito, doce, wafer, recheado de morango",
+    "ENERGIA": 513,
+    "PROTEINA": "4,5",
+    "LIPIDEOS": "26,4",
+    "CARBOIDRATO": "67,4"
+  },
+  {
+    "DESCRICAO": "Biscoito, salgado, cream cracker",
+    "ENERGIA": 432,
+    "PROTEINA": "10,1",
+    "LIPIDEOS": "14,4",
+    "CARBOIDRATO": "68,7"
+  },
+  {
+    "DESCRICAO": "Bolo, mistura para",
+    "ENERGIA": 419,
+    "PROTEINA": "6,2",
+    "LIPIDEOS": "6,1",
+    "CARBOIDRATO": "84,7"
+  },
+  {
+    "DESCRICAO": "Bolo, pronto, aipim",
+    "ENERGIA": 324,
+    "PROTEINA": "4,4",
+    "LIPIDEOS": "12,7",
+    "CARBOIDRATO": "47,9"
+  },
+  {
+    "DESCRICAO": "Bolo, pronto, chocolate",
+    "ENERGIA": 410,
+    "PROTEINA": "6,2",
+    "LIPIDEOS": "18,5",
+    "CARBOIDRATO": "54,7"
+  },
+  {
+    "DESCRICAO": "Bolo, pronto, coco",
+    "ENERGIA": 333,
+    "PROTEINA": "5,7",
+    "LIPIDEOS": "11,3",
+    "CARBOIDRATO": "52,3"
+  },
+  {
+    "DESCRICAO": "Bolo, pronto, milho",
+    "ENERGIA": 311,
+    "PROTEINA": "4,8",
+    "LIPIDEOS": "12,4",
+    "CARBOIDRATO": "45,1"
+  },
+  {
+    "DESCRICAO": "Canjica, branca, crua",
+    "ENERGIA": 358,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": 1,
+    "CARBOIDRATO": "78,1"
+  },
+  {
+    "DESCRICAO": "Canjica, com leite integral",
+    "ENERGIA": 112,
+    "PROTEINA": "2,4",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "23,6"
+  },
+  {
+    "DESCRICAO": "Cereais, milho, flocos, com sal",
+    "ENERGIA": 370,
+    "PROTEINA": "7,3",
+    "LIPIDEOS": "1,6",
+    "CARBOIDRATO": "80,8"
+  },
+  {
+    "DESCRICAO": "Cereais, milho, flocos, sem sal",
+    "ENERGIA": 363,
+    "PROTEINA": "6,9",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "80,4"
+  },
+  {
+    "DESCRICAO": "Cereais, mingau, milho, infantil",
+    "ENERGIA": 394,
+    "PROTEINA": "6,4",
+    "LIPIDEOS": "1,1",
+    "CARBOIDRATO": "87,3"
+  },
+  {
+    "DESCRICAO": "Cereais, mistura para vitamina, trigo, cevada e aveia",
+    "ENERGIA": 381,
+    "PROTEINA": "8,9",
+    "LIPIDEOS": "2,1",
+    "CARBOIDRATO": "81,6"
+  },
+  {
+    "DESCRICAO": "Cereal matinal, milho",
+    "ENERGIA": 365,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": 1,
+    "CARBOIDRATO": "83,8"
+  },
+  {
+    "DESCRICAO": "Cereal matinal, milho, açúcar",
+    "ENERGIA": 377,
+    "PROTEINA": "4,7",
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": "88,8"
+  },
+  {
+    "DESCRICAO": "Creme de arroz, pó",
+    "ENERGIA": 386,
+    "PROTEINA": 7,
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "83,9"
+  },
+  {
+    "DESCRICAO": "Creme de milho, pó",
+    "ENERGIA": 333,
+    "PROTEINA": "4,8",
+    "LIPIDEOS": "1,6",
+    "CARBOIDRATO": "86,1"
+  },
+  {
+    "DESCRICAO": "Curau, milho verde",
+    "ENERGIA": 78,
+    "PROTEINA": "2,4",
+    "LIPIDEOS": "1,6",
+    "CARBOIDRATO": "13,9"
+  },
+  {
+    "DESCRICAO": "Curau, milho verde, mistura para",
+    "ENERGIA": 402,
+    "PROTEINA": "2,2",
+    "LIPIDEOS": "13,4",
+    "CARBOIDRATO": "79,8"
+  },
+  {
+    "DESCRICAO": "Farinha, de arroz, enriquecida",
+    "ENERGIA": 363,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "85,5"
+  },
+  {
+    "DESCRICAO": "Farinha, de centeio, integral",
+    "ENERGIA": 336,
+    "PROTEINA": "12,5",
+    "LIPIDEOS": "1,8",
+    "CARBOIDRATO": "73,3"
+  },
+  {
+    "DESCRICAO": "Farinha, de milho, amarela",
+    "ENERGIA": 351,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": "1,5",
+    "CARBOIDRATO": "79,1"
+  },
+  {
+    "DESCRICAO": "Farinha, de rosca",
+    "ENERGIA": 371,
+    "PROTEINA": "11,4",
+    "LIPIDEOS": "1,5",
+    "CARBOIDRATO": "75,8"
+  },
+  {
+    "DESCRICAO": "Farinha, de trigo",
+    "ENERGIA": 360,
+    "PROTEINA": "9,8",
+    "LIPIDEOS": "1,4",
+    "CARBOIDRATO": "75,1"
+  },
+  {
+    "DESCRICAO": "Farinha, láctea, de cereais",
+    "ENERGIA": 415,
+    "PROTEINA": "11,9",
+    "LIPIDEOS": "5,8",
+    "CARBOIDRATO": "77,8"
+  },
+  {
+    "DESCRICAO": "Lasanha, massa fresca, cozida",
+    "ENERGIA": 164,
+    "PROTEINA": "5,8",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "32,5"
+  },
+  {
+    "DESCRICAO": "Lasanha, massa fresca, crua",
+    "ENERGIA": 220,
+    "PROTEINA": 7,
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": "45,1"
+  },
+  {
+    "DESCRICAO": "Macarrão, instantâneo",
+    "ENERGIA": 436,
+    "PROTEINA": "8,8",
+    "LIPIDEOS": "17,2",
+    "CARBOIDRATO": "62,4"
+  },
+  {
+    "DESCRICAO": "Macarrão, trigo, cru",
+    "ENERGIA": 371,
+    "PROTEINA": 10,
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": "77,9"
+  },
+  {
+    "DESCRICAO": "Macarrão, trigo, cru, com ovos",
+    "ENERGIA": 371,
+    "PROTEINA": "10,3",
+    "LIPIDEOS": 2,
+    "CARBOIDRATO": "76,6"
+  },
+  {
+    "DESCRICAO": "Milho, amido, cru",
+    "ENERGIA": 361,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "87,1"
+  },
+  {
+    "DESCRICAO": "Milho, fubá, cru",
+    "ENERGIA": 353,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": "1,9",
+    "CARBOIDRATO": "78,9"
+  },
+  {
+    "DESCRICAO": "Milho, verde, cru",
+    "ENERGIA": 138,
+    "PROTEINA": "6,6",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": "28,6"
+  },
+  {
+    "DESCRICAO": "Milho, verde, enlatado, drenado",
+    "ENERGIA": 98,
+    "PROTEINA": "3,2",
+    "LIPIDEOS": "2,4",
+    "CARBOIDRATO": "17,1"
+  },
+  {
+    "DESCRICAO": "Mingau tradicional, pó",
+    "ENERGIA": 373,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "89,3"
+  },
+  {
+    "DESCRICAO": "Pamonha, barra para cozimento, pré-cozida",
+    "ENERGIA": 171,
+    "PROTEINA": "2,6",
+    "LIPIDEOS": "4,8",
+    "CARBOIDRATO": "30,7"
+  },
+  {
+    "DESCRICAO": "Pão, aveia, forma",
+    "ENERGIA": 343,
+    "PROTEINA": "12,4",
+    "LIPIDEOS": "5,7",
+    "CARBOIDRATO": "59,6"
+  },
+  {
+    "DESCRICAO": "Pão, de soja",
+    "ENERGIA": 309,
+    "PROTEINA": "11,3",
+    "LIPIDEOS": "3,6",
+    "CARBOIDRATO": "56,5"
+  },
+  {
+    "DESCRICAO": "Pão, glúten, forma",
+    "ENERGIA": 253,
+    "PROTEINA": 12,
+    "LIPIDEOS": "2,7",
+    "CARBOIDRATO": "44,1"
+  },
+  {
+    "DESCRICAO": "Pão, milho, forma",
+    "ENERGIA": 292,
+    "PROTEINA": "8,3",
+    "LIPIDEOS": "3,1",
+    "CARBOIDRATO": "56,4"
+  },
+  {
+    "DESCRICAO": "Pão, trigo, forma, integral",
+    "ENERGIA": 253,
+    "PROTEINA": "9,4",
+    "LIPIDEOS": "3,7",
+    "CARBOIDRATO": "49,9"
+  },
+  {
+    "DESCRICAO": "Pão, trigo, francês",
+    "ENERGIA": 300,
+    "PROTEINA": 8,
+    "LIPIDEOS": "3,1",
+    "CARBOIDRATO": "58,6"
+  },
+  {
+    "DESCRICAO": "Pão, trigo, sovado",
+    "ENERGIA": 311,
+    "PROTEINA": "8,4",
+    "LIPIDEOS": "2,8",
+    "CARBOIDRATO": "61,5"
+  },
+  {
+    "DESCRICAO": "Pastel, de carne, cru",
+    "ENERGIA": 289,
+    "PROTEINA": "10,7",
+    "LIPIDEOS": "8,8",
+    "CARBOIDRATO": 42
+  },
+  {
+    "DESCRICAO": "Pastel, de carne, frito",
+    "ENERGIA": 388,
+    "PROTEINA": "10,1",
+    "LIPIDEOS": "20,1",
+    "CARBOIDRATO": "43,8"
+  },
+  {
+    "DESCRICAO": "Pastel, de queijo, cru",
+    "ENERGIA": 308,
+    "PROTEINA": "9,9",
+    "LIPIDEOS": "9,6",
+    "CARBOIDRATO": "45,9"
+  },
+  {
+    "DESCRICAO": "Pastel, de queijo, frito",
+    "ENERGIA": 422,
+    "PROTEINA": "8,7",
+    "LIPIDEOS": "22,7",
+    "CARBOIDRATO": "48,1"
+  },
+  {
+    "DESCRICAO": "Pastel, massa, crua",
+    "ENERGIA": 310,
+    "PROTEINA": "6,9",
+    "LIPIDEOS": "5,5",
+    "CARBOIDRATO": "57,4"
+  },
+  {
+    "DESCRICAO": "Pastel, massa, frita",
+    "ENERGIA": 570,
+    "PROTEINA": 6,
+    "LIPIDEOS": "40,9",
+    "CARBOIDRATO": "49,3"
+  },
+  {
+    "DESCRICAO": "Pipoca, com óleo de soja, sem sal",
+    "ENERGIA": 448,
+    "PROTEINA": "9,9",
+    "LIPIDEOS": "15,9",
+    "CARBOIDRATO": "70,3"
+  },
+  {
+    "DESCRICAO": "Polenta, pré-cozida",
+    "ENERGIA": 103,
+    "PROTEINA": "2,3",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "23,3"
+  },
+  {
+    "DESCRICAO": "Torrada, pão francês",
+    "ENERGIA": 377,
+    "PROTEINA": "10,5",
+    "LIPIDEOS": "3,3",
+    "CARBOIDRATO": "74,6"
+  },
+  {
+    "DESCRICAO": "Abóbora, cabotian, cozida",
+    "ENERGIA": 48,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": "10,8"
+  },
+  {
+    "DESCRICAO": "Abóbora, cabotian, crua",
+    "ENERGIA": 39,
+    "PROTEINA": "1,7",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "8,4"
+  },
+  {
+    "DESCRICAO": "Abóbora, menina brasileira, crua",
+    "ENERGIA": 14,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "3,3"
+  },
+  {
+    "DESCRICAO": "Abóbora, moranga, crua",
+    "ENERGIA": 12,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "2,7"
+  },
+  {
+    "DESCRICAO": "Abóbora, moranga, refogada",
+    "ENERGIA": 29,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,8",
+    "CARBOIDRATO": 6
+  },
+  {
+    "DESCRICAO": "Abóbora, pescoço, crua",
+    "ENERGIA": 24,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "6,1"
+  },
+  {
+    "DESCRICAO": "Abobrinha, italiana, cozida",
+    "ENERGIA": 15,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": 3
+  },
+  {
+    "DESCRICAO": "Abobrinha, italiana, crua",
+    "ENERGIA": 19,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,3"
+  },
+  {
+    "DESCRICAO": "Abobrinha, italiana, refogada",
+    "ENERGIA": 24,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,8",
+    "CARBOIDRATO": "4,2"
+  },
+  {
+    "DESCRICAO": "Abobrinha, paulista, crua",
+    "ENERGIA": 31,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,9"
+  },
+  {
+    "DESCRICAO": "Acelga, crua",
+    "ENERGIA": 21,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,6"
+  },
+  {
+    "DESCRICAO": "Agrião, cru",
+    "ENERGIA": 17,
+    "PROTEINA": "2,7",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "2,3"
+  },
+  {
+    "DESCRICAO": "Aipo, cru",
+    "ENERGIA": 19,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,3"
+  },
+  {
+    "DESCRICAO": "Alface, americana, crua",
+    "ENERGIA": 9,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "1,7"
+  },
+  {
+    "DESCRICAO": "Alface, crespa, crua",
+    "ENERGIA": 11,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "1,7"
+  },
+  {
+    "DESCRICAO": "Alface, lisa, crua",
+    "ENERGIA": 14,
+    "PROTEINA": "1,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "2,4"
+  },
+  {
+    "DESCRICAO": "Alface, roxa, crua",
+    "ENERGIA": 13,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "2,5"
+  },
+  {
+    "DESCRICAO": "Alfavaca, crua",
+    "ENERGIA": 29,
+    "PROTEINA": "2,7",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "5,2"
+  },
+  {
+    "DESCRICAO": "Alho, cru",
+    "ENERGIA": 113,
+    "PROTEINA": 7,
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "23,9"
+  },
+  {
+    "DESCRICAO": "Alho-poró, cru",
+    "ENERGIA": 32,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "6,9"
+  },
+  {
+    "DESCRICAO": "Almeirão, cru",
+    "ENERGIA": 18,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "3,3"
+  },
+  {
+    "DESCRICAO": "Almeirão, refogado",
+    "ENERGIA": 65,
+    "PROTEINA": "1,7",
+    "LIPIDEOS": "4,8",
+    "CARBOIDRATO": "5,7"
+  },
+  {
+    "DESCRICAO": "Batata, baroa, cozida",
+    "ENERGIA": 80,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "18,9"
+  },
+  {
+    "DESCRICAO": "Batata, baroa, crua",
+    "ENERGIA": 101,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": 24
+  },
+  {
+    "DESCRICAO": "Batata, doce, cozida",
+    "ENERGIA": 77,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "18,4"
+  },
+  {
+    "DESCRICAO": "Batata, doce, crua",
+    "ENERGIA": 118,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "28,2"
+  },
+  {
+    "DESCRICAO": "Batata, frita, tipo chips, industrializada",
+    "ENERGIA": 543,
+    "PROTEINA": "5,6",
+    "LIPIDEOS": "36,6",
+    "CARBOIDRATO": "51,2"
+  },
+  {
+    "DESCRICAO": "Batata, inglesa, cozida",
+    "ENERGIA": 52,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "11,9"
+  },
+  {
+    "DESCRICAO": "Batata, inglesa, crua",
+    "ENERGIA": 64,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "14,7"
+  },
+  {
+    "DESCRICAO": "Batata, inglesa, frita",
+    "ENERGIA": 267,
+    "PROTEINA": 5,
+    "LIPIDEOS": "13,1",
+    "CARBOIDRATO": "35,6"
+  },
+  {
+    "DESCRICAO": "Batata, inglesa, sauté",
+    "ENERGIA": 68,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": "14,1"
+  },
+  {
+    "DESCRICAO": "Berinjela, cozida",
+    "ENERGIA": 19,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,5"
+  },
+  {
+    "DESCRICAO": "Berinjela, crua",
+    "ENERGIA": 20,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,4"
+  },
+  {
+    "DESCRICAO": "Beterraba, cozida",
+    "ENERGIA": 32,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,2"
+  },
+  {
+    "DESCRICAO": "Beterraba, crua",
+    "ENERGIA": 49,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "11,1"
+  },
+  {
+    "DESCRICAO": "Biscoito, polvilho doce",
+    "ENERGIA": 438,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "12,2",
+    "CARBOIDRATO": "80,5"
+  },
+  {
+    "DESCRICAO": "Brócolis, cozido",
+    "ENERGIA": 25,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "4,4"
+  },
+  {
+    "DESCRICAO": "Brócolis, cru",
+    "ENERGIA": 25,
+    "PROTEINA": "3,6",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": 4
+  },
+  {
+    "DESCRICAO": "Cará, cozido",
+    "ENERGIA": 78,
+    "PROTEINA": "1,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "18,9"
+  },
+  {
+    "DESCRICAO": "Cará, cru",
+    "ENERGIA": 96,
+    "PROTEINA": "2,3",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": 23
+  },
+  {
+    "DESCRICAO": "Caruru, cru",
+    "ENERGIA": 34,
+    "PROTEINA": "3,2",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": 6
+  },
+  {
+    "DESCRICAO": "Catalonha, crua",
+    "ENERGIA": 24,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "4,8"
+  },
+  {
+    "DESCRICAO": "Catalonha, refogada",
+    "ENERGIA": 63,
+    "PROTEINA": 2,
+    "LIPIDEOS": "4,8",
+    "CARBOIDRATO": "4,8"
+  },
+  {
+    "DESCRICAO": "Cebola, crua",
+    "ENERGIA": 39,
+    "PROTEINA": "1,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "8,9"
+  },
+  {
+    "DESCRICAO": "Cebolinha, crua",
+    "ENERGIA": 20,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "3,4"
+  },
+  {
+    "DESCRICAO": "Cenoura, cozida",
+    "ENERGIA": 30,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "6,7"
+  },
+  {
+    "DESCRICAO": "Cenoura, crua",
+    "ENERGIA": 34,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "7,7"
+  },
+  {
+    "DESCRICAO": "Chicória, crua",
+    "ENERGIA": 14,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "2,9"
+  },
+  {
+    "DESCRICAO": "Chuchu, cozido",
+    "ENERGIA": 19,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "4,8"
+  },
+  {
+    "DESCRICAO": "Chuchu, cru",
+    "ENERGIA": 17,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,1"
+  },
+  {
+    "DESCRICAO": "Coentro, folhas desidratadas",
+    "ENERGIA": 309,
+    "PROTEINA": "20,9",
+    "LIPIDEOS": "10,4",
+    "CARBOIDRATO": 48
+  },
+  {
+    "DESCRICAO": "Couve, manteiga, crua",
+    "ENERGIA": 27,
+    "PROTEINA": "2,9",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "4,3"
+  },
+  {
+    "DESCRICAO": "Couve, manteiga, refogada",
+    "ENERGIA": 90,
+    "PROTEINA": "1,7",
+    "LIPIDEOS": "6,6",
+    "CARBOIDRATO": "8,7"
+  },
+  {
+    "DESCRICAO": "Couve-flor, crua",
+    "ENERGIA": 23,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "4,5"
+  },
+  {
+    "DESCRICAO": "Couve-flor, cozida",
+    "ENERGIA": 19,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "3,9"
+  },
+  {
+    "DESCRICAO": "Espinafre, Nova Zelândia, cru",
+    "ENERGIA": 16,
+    "PROTEINA": 2,
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "2,6"
+  },
+  {
+    "DESCRICAO": "Espinafre, Nova Zelândia, refogado",
+    "ENERGIA": 67,
+    "PROTEINA": "2,7",
+    "LIPIDEOS": "5,4",
+    "CARBOIDRATO": "4,2"
+  },
+  {
+    "DESCRICAO": "Farinha, de mandioca, crua",
+    "ENERGIA": 361,
+    "PROTEINA": "1,6",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "87,9"
+  },
+  {
+    "DESCRICAO": "Farinha, de mandioca, torrada",
+    "ENERGIA": 365,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "89,2"
+  },
+  {
+    "DESCRICAO": "Farinha, de puba",
+    "ENERGIA": 360,
+    "PROTEINA": "1,6",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "87,3"
+  },
+  {
+    "DESCRICAO": "Fécula, de mandioca",
+    "ENERGIA": 331,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "81,1"
+  },
+  {
+    "DESCRICAO": "Feijão, broto, cru",
+    "ENERGIA": 39,
+    "PROTEINA": "4,2",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,8"
+  },
+  {
+    "DESCRICAO": "Inhame, cru",
+    "ENERGIA": 97,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "23,2"
+  },
+  {
+    "DESCRICAO": "Jiló, cru",
+    "ENERGIA": 27,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "6,2"
+  },
+  {
+    "DESCRICAO": "Jurubeba, crua",
+    "ENERGIA": 126,
+    "PROTEINA": "4,4",
+    "LIPIDEOS": "3,9",
+    "CARBOIDRATO": "23,1"
+  },
+  {
+    "DESCRICAO": "Mandioca, cozida",
+    "ENERGIA": 125,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "30,1"
+  },
+  {
+    "DESCRICAO": "Mandioca, crua",
+    "ENERGIA": 151,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "36,2"
+  },
+  {
+    "DESCRICAO": "Mandioca, farofa, temperada",
+    "ENERGIA": 406,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "9,1",
+    "CARBOIDRATO": "80,3"
+  },
+  {
+    "DESCRICAO": "Mandioca, frita",
+    "ENERGIA": 300,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "11,2",
+    "CARBOIDRATO": "50,3"
+  },
+  {
+    "DESCRICAO": "Manjericão, cru",
+    "ENERGIA": 21,
+    "PROTEINA": 2,
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "3,6"
+  },
+  {
+    "DESCRICAO": "Maxixe, cru",
+    "ENERGIA": 14,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "2,7"
+  },
+  {
+    "DESCRICAO": "Mostarda, folha, crua",
+    "ENERGIA": 18,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "3,2"
+  },
+  {
+    "DESCRICAO": "Nhoque, batata, cozido",
+    "ENERGIA": 181,
+    "PROTEINA": "5,9",
+    "LIPIDEOS": "1,9",
+    "CARBOIDRATO": "36,8"
+  },
+  {
+    "DESCRICAO": "Nabo, cru",
+    "ENERGIA": 18,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,1"
+  },
+  {
+    "DESCRICAO": "Palmito, juçara, em conserva",
+    "ENERGIA": 23,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "4,3"
+  },
+  {
+    "DESCRICAO": "Palmito, pupunha, em conserva",
+    "ENERGIA": 29,
+    "PROTEINA": "2,5",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "5,5"
+  },
+  {
+    "DESCRICAO": "Pão, de queijo, assado",
+    "ENERGIA": 363,
+    "PROTEINA": "5,1",
+    "LIPIDEOS": "24,6",
+    "CARBOIDRATO": "34,2"
+  },
+  {
+    "DESCRICAO": "Pão, de queijo, cru",
+    "ENERGIA": 295,
+    "PROTEINA": "3,6",
+    "LIPIDEOS": 14,
+    "CARBOIDRATO": "38,5"
+  },
+  {
+    "DESCRICAO": "Pepino, cru",
+    "ENERGIA": 10,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": 2
+  },
+  {
+    "DESCRICAO": "Pimentão, amarelo, cru",
+    "ENERGIA": 28,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": 6
+  },
+  {
+    "DESCRICAO": "Pimentão, verde, cru",
+    "ENERGIA": 21,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "4,9"
+  },
+  {
+    "DESCRICAO": "Pimentão, vermelho, cru",
+    "ENERGIA": 23,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "5,5"
+  },
+  {
+    "DESCRICAO": "Polvilho, doce",
+    "ENERGIA": 351,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "86,8"
+  },
+  {
+    "DESCRICAO": "Quiabo, cru",
+    "ENERGIA": 30,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "6,4"
+  },
+  {
+    "DESCRICAO": "Rabanete, cru",
+    "ENERGIA": 14,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "2,7"
+  },
+  {
+    "DESCRICAO": "Repolho, branco, cru",
+    "ENERGIA": 17,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "3,9"
+  },
+  {
+    "DESCRICAO": "Repolho, roxo, cru",
+    "ENERGIA": 31,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,2"
+  },
+  {
+    "DESCRICAO": "Repolho, roxo, refogado",
+    "ENERGIA": 42,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "7,6"
+  },
+  {
+    "DESCRICAO": "Rúcula, crua",
+    "ENERGIA": 13,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "2,2"
+  },
+  {
+    "DESCRICAO": "Salsa, crua",
+    "ENERGIA": 33,
+    "PROTEINA": "3,3",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": "5,7"
+  },
+  {
+    "DESCRICAO": "Seleta de legumes, enlatada",
+    "ENERGIA": 57,
+    "PROTEINA": "3,4",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "12,7"
+  },
+  {
+    "DESCRICAO": "Serralha, crua",
+    "ENERGIA": 30,
+    "PROTEINA": "2,7",
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": "4,9"
+  },
+  {
+    "DESCRICAO": "Taioba, crua",
+    "ENERGIA": 34,
+    "PROTEINA": "2,9",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": "5,4"
+  },
+  {
+    "DESCRICAO": "Tomate, com semente, cru",
+    "ENERGIA": 15,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "3,1"
+  },
+  {
+    "DESCRICAO": "Tomate, extrato",
+    "ENERGIA": 61,
+    "PROTEINA": "2,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": 15
+  },
+  {
+    "DESCRICAO": "Tomate, molho industrializado",
+    "ENERGIA": 38,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": "7,7"
+  },
+  {
+    "DESCRICAO": "Tomate, purê",
+    "ENERGIA": 28,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "6,9"
+  },
+  {
+    "DESCRICAO": "Tomate, salada",
+    "ENERGIA": 21,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "5,1"
+  },
+  {
+    "DESCRICAO": "Vagem, crua",
+    "ENERGIA": 25,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "5,3"
+  },
+  {
+    "DESCRICAO": "Abacate, cru",
+    "ENERGIA": 96,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "8,4",
+    "CARBOIDRATO": 6
+  },
+  {
+    "DESCRICAO": "Abacaxi, cru",
+    "ENERGIA": 48,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "12,3"
+  },
+  {
+    "DESCRICAO": "Abacaxi, polpa, congelada",
+    "ENERGIA": 31,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,8"
+  },
+  {
+    "DESCRICAO": "Abiu, cru",
+    "ENERGIA": 62,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": "14,9"
+  },
+  {
+    "DESCRICAO": "Açaí, polpa, com xarope de guaraná e glucose",
+    "ENERGIA": 110,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "3,7",
+    "CARBOIDRATO": "21,5"
+  },
+  {
+    "DESCRICAO": "Açaí, polpa, congelada",
+    "ENERGIA": 58,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "3,9",
+    "CARBOIDRATO": "6,2"
+  },
+  {
+    "DESCRICAO": "Acerola, crua",
+    "ENERGIA": 33,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": 8
+  },
+  {
+    "DESCRICAO": "Acerola, polpa, congelada",
+    "ENERGIA": 22,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "5,5"
+  },
+  {
+    "DESCRICAO": "Ameixa, calda, enlatada",
+    "ENERGIA": 183,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "46,9"
+  },
+  {
+    "DESCRICAO": "Ameixa, crua",
+    "ENERGIA": 53,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "13,9"
+  },
+  {
+    "DESCRICAO": "Ameixa, em calda, enlatada, drenada",
+    "ENERGIA": 177,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "47,7"
+  },
+  {
+    "DESCRICAO": "Atemóia, crua",
+    "ENERGIA": 97,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "25,3"
+  },
+  {
+    "DESCRICAO": "Banana, da terra, crua",
+    "ENERGIA": 128,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "33,7"
+  },
+  {
+    "DESCRICAO": "Banana, doce em barra",
+    "ENERGIA": 280,
+    "PROTEINA": "2,2",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "75,7"
+  },
+  {
+    "DESCRICAO": "Banana, figo, crua",
+    "ENERGIA": 105,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "27,8"
+  },
+  {
+    "DESCRICAO": "Banana, maçã, crua",
+    "ENERGIA": 87,
+    "PROTEINA": "1,8",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "22,3"
+  },
+  {
+    "DESCRICAO": "Banana, nanica, crua",
+    "ENERGIA": 92,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "23,8"
+  },
+  {
+    "DESCRICAO": "Banana, ouro, crua",
+    "ENERGIA": 112,
+    "PROTEINA": "1,5",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "29,3"
+  },
+  {
+    "DESCRICAO": "Banana, pacova, crua",
+    "ENERGIA": 78,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "20,3"
+  },
+  {
+    "DESCRICAO": "Banana, prata, crua",
+    "ENERGIA": 98,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": 26
+  },
+  {
+    "DESCRICAO": "Cacau, cru",
+    "ENERGIA": 74,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "19,4"
+  },
+  {
+    "DESCRICAO": "Cajá-Manga, cru",
+    "ENERGIA": 46,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "11,4"
+  },
+  {
+    "DESCRICAO": "Cajá, polpa, congelada",
+    "ENERGIA": 26,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "6,4"
+  },
+  {
+    "DESCRICAO": "Caju, cru",
+    "ENERGIA": 43,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "10,3"
+  },
+  {
+    "DESCRICAO": "Caju, polpa, congelada",
+    "ENERGIA": 37,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "9,4"
+  },
+  {
+    "DESCRICAO": "Caju, suco concentrado, envasado",
+    "ENERGIA": 45,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "10,7"
+  },
+  {
+    "DESCRICAO": "Caqui, chocolate, cru",
+    "ENERGIA": 71,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "19,3"
+  },
+  {
+    "DESCRICAO": "Carambola, crua",
+    "ENERGIA": 46,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "11,5"
+  },
+  {
+    "DESCRICAO": "Ciriguela, crua",
+    "ENERGIA": 76,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "18,9"
+  },
+  {
+    "DESCRICAO": "Cupuaçu, cru",
+    "ENERGIA": 49,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": 1,
+    "CARBOIDRATO": "10,4"
+  },
+  {
+    "DESCRICAO": "Cupuaçu, polpa, congelada",
+    "ENERGIA": 49,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": "11,4"
+  },
+  {
+    "DESCRICAO": "Figo, cru",
+    "ENERGIA": 41,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "10,2"
+  },
+  {
+    "DESCRICAO": "Figo, enlatado, em calda",
+    "ENERGIA": 184,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "50,3"
+  },
+  {
+    "DESCRICAO": "Fruta-pão, crua",
+    "ENERGIA": 67,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "17,2"
+  },
+  {
+    "DESCRICAO": "Goiaba, branca, com casca, crua",
+    "ENERGIA": 52,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "12,4"
+  },
+  {
+    "DESCRICAO": "Goiaba, doce em pasta",
+    "ENERGIA": 269,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "74,1"
+  },
+  {
+    "DESCRICAO": "Goiaba, doce, cascão",
+    "ENERGIA": 286,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "78,7"
+  },
+  {
+    "DESCRICAO": "Goiaba, vermelha, com casca, crua",
+    "ENERGIA": 54,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": 13
+  },
+  {
+    "DESCRICAO": "Graviola, crua",
+    "ENERGIA": 62,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "15,8"
+  },
+  {
+    "DESCRICAO": "Graviola, polpa, congelada",
+    "ENERGIA": 38,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "9,8"
+  },
+  {
+    "DESCRICAO": "Jabuticaba, crua",
+    "ENERGIA": 58,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "15,3"
+  },
+  {
+    "DESCRICAO": "Jaca, crua",
+    "ENERGIA": 88,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "22,5"
+  },
+  {
+    "DESCRICAO": "Jambo, cru",
+    "ENERGIA": 27,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "6,5"
+  },
+  {
+    "DESCRICAO": "Jamelão, cru",
+    "ENERGIA": 41,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "10,6"
+  },
+  {
+    "DESCRICAO": "Kiwi, cru",
+    "ENERGIA": 51,
+    "PROTEINA": "1,3",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": "11,5"
+  },
+  {
+    "DESCRICAO": "Laranja, baía, crua",
+    "ENERGIA": 45,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "11,5"
+  },
+  {
+    "DESCRICAO": "Laranja, baía, suco",
+    "ENERGIA": 37,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "8,7"
+  },
+  {
+    "DESCRICAO": "Laranja, da terra, crua",
+    "ENERGIA": 51,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "12,9"
+  },
+  {
+    "DESCRICAO": "Laranja, da terra, suco",
+    "ENERGIA": 41,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "9,6"
+  },
+  {
+    "DESCRICAO": "Laranja, lima, crua",
+    "ENERGIA": 46,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "11,5"
+  },
+  {
+    "DESCRICAO": "Laranja, lima, suco",
+    "ENERGIA": 39,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "9,2"
+  },
+  {
+    "DESCRICAO": "Laranja, pêra, crua",
+    "ENERGIA": 37,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "8,9"
+  },
+  {
+    "DESCRICAO": "Laranja, pêra, suco",
+    "ENERGIA": 33,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,6"
+  },
+  {
+    "DESCRICAO": "Laranja, valência, crua",
+    "ENERGIA": 46,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "11,7"
+  },
+  {
+    "DESCRICAO": "Laranja, valência, suco",
+    "ENERGIA": 36,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "8,6"
+  },
+  {
+    "DESCRICAO": "Limão, cravo, suco",
+    "ENERGIA": 14,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "5,2"
+  },
+  {
+    "DESCRICAO": "Limão, galego, suco",
+    "ENERGIA": 22,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "7,3"
+  },
+  {
+    "DESCRICAO": "Limão, tahiti, cru",
+    "ENERGIA": 32,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "11,1"
+  },
+  {
+    "DESCRICAO": "Maçã, Argentina, com casca, crua",
+    "ENERGIA": 63,
+    "PROTEINA": "0,2",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "16,6"
+  },
+  {
+    "DESCRICAO": "Maçã, Fuji, com casca, crua",
+    "ENERGIA": 56,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "15,2"
+  },
+  {
+    "DESCRICAO": "Macaúba, crua",
+    "ENERGIA": 404,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "40,7",
+    "CARBOIDRATO": "13,9"
+  },
+  {
+    "DESCRICAO": "Mamão, doce em calda, drenado",
+    "ENERGIA": 196,
+    "PROTEINA": "0,2",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": 54
+  },
+  {
+    "DESCRICAO": "Mamão, Formosa, cru",
+    "ENERGIA": 45,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "11,6"
+  },
+  {
+    "DESCRICAO": "Mamão, Papaia, cru",
+    "ENERGIA": 40,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "10,4"
+  },
+  {
+    "DESCRICAO": "Mamão verde, doce em calda, drenado",
+    "ENERGIA": 209,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "57,6"
+  },
+  {
+    "DESCRICAO": "Manga, Haden, crua",
+    "ENERGIA": 64,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "16,7"
+  },
+  {
+    "DESCRICAO": "Manga, Palmer, crua",
+    "ENERGIA": 72,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "19,4"
+  },
+  {
+    "DESCRICAO": "Manga, polpa, congelada",
+    "ENERGIA": 48,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "12,5"
+  },
+  {
+    "DESCRICAO": "Manga, Tommy Atkins, crua",
+    "ENERGIA": 51,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "12,8"
+  },
+  {
+    "DESCRICAO": "Maracujá, cru",
+    "ENERGIA": 68,
+    "PROTEINA": 2,
+    "LIPIDEOS": "2,1",
+    "CARBOIDRATO": "12,3"
+  },
+  {
+    "DESCRICAO": "Maracujá, polpa, congelada",
+    "ENERGIA": 39,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "9,6"
+  },
+  {
+    "DESCRICAO": "Maracujá, suco concentrado, envasado",
+    "ENERGIA": 42,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "9,6"
+  },
+  {
+    "DESCRICAO": "Melancia, crua",
+    "ENERGIA": 33,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "8,1"
+  },
+  {
+    "DESCRICAO": "Melão, cru",
+    "ENERGIA": 29,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "7,5"
+  },
+  {
+    "DESCRICAO": "Mexerica, Murcote, crua",
+    "ENERGIA": 58,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "14,9"
+  },
+  {
+    "DESCRICAO": "Mexerica, Rio, crua",
+    "ENERGIA": 37,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "9,3"
+  },
+  {
+    "DESCRICAO": "Morango, cru",
+    "ENERGIA": 30,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "6,8"
+  },
+  {
+    "DESCRICAO": "Nêspera, crua",
+    "ENERGIA": 43,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "11,5"
+  },
+  {
+    "DESCRICAO": "Pequi, cru",
+    "ENERGIA": 205,
+    "PROTEINA": "2,3",
+    "LIPIDEOS": 18,
+    "CARBOIDRATO": 13
+  },
+  {
+    "DESCRICAO": "Pêra, Park, crua",
+    "ENERGIA": 61,
+    "PROTEINA": "0,2",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "16,1"
+  },
+  {
+    "DESCRICAO": "Pêra, Williams, crua",
+    "ENERGIA": 53,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": 14
+  },
+  {
+    "DESCRICAO": "Pêssego, Aurora, cru",
+    "ENERGIA": 36,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "9,3"
+  },
+  {
+    "DESCRICAO": "Pêssego, enlatado, em calda",
+    "ENERGIA": 63,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "16,9"
+  },
+  {
+    "DESCRICAO": "Pinha, crua",
+    "ENERGIA": 88,
+    "PROTEINA": "1,5",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "22,4"
+  },
+  {
+    "DESCRICAO": "Pitanga, crua",
+    "ENERGIA": 41,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "10,2"
+  },
+  {
+    "DESCRICAO": "Pitanga, polpa, congelada",
+    "ENERGIA": 19,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "4,8"
+  },
+  {
+    "DESCRICAO": "Romã, crua",
+    "ENERGIA": 56,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "15,1"
+  },
+  {
+    "DESCRICAO": "Tamarindo, cru",
+    "ENERGIA": 276,
+    "PROTEINA": "3,2",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "72,5"
+  },
+  {
+    "DESCRICAO": "Tangerina, Poncã, crua",
+    "ENERGIA": 38,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "9,6"
+  },
+  {
+    "DESCRICAO": "Tangerina, Poncã, suco",
+    "ENERGIA": 36,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "8,8"
+  },
+  {
+    "DESCRICAO": "Tucumã, cru",
+    "ENERGIA": 262,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "19,1",
+    "CARBOIDRATO": "26,5"
+  },
+  {
+    "DESCRICAO": "Umbu, cru",
+    "ENERGIA": 37,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "9,4"
+  },
+  {
+    "DESCRICAO": "Umbu, polpa, congelada",
+    "ENERGIA": 34,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "8,8"
+  },
+  {
+    "DESCRICAO": "Uva, Itália, crua",
+    "ENERGIA": 53,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "13,6"
+  },
+  {
+    "DESCRICAO": "Uva, Rubi, crua",
+    "ENERGIA": 49,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "12,7"
+  },
+  {
+    "DESCRICAO": "Uva, suco concentrado, envasado",
+    "ENERGIA": 58,
+    "PROTEINA": "Tr",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "14,7"
+  },
+  {
+    "DESCRICAO": "Azeite, de dendê",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Azeite, de oliva, extra virgem",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Manteiga, com sal",
+    "ENERGIA": 726,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "82,4",
+    "CARBOIDRATO": "0,1"
+  },
+  {
+    "DESCRICAO": "Manteiga, sem sal",
+    "ENERGIA": 758,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": 86,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Margarina, com óleo hidrogenado, com sal (65% de lipídeos)",
+    "ENERGIA": 596,
+    "PROTEINA": "Tr",
+    "LIPIDEOS": "67,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Margarina, com óleo hidrogenado, sem sal (80% de lipídeos)",
+    "ENERGIA": 723,
+    "PROTEINA": "Tr",
+    "LIPIDEOS": "81,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Margarina, com óleo interesterificado, com sal (65%de lipídeos)",
+    "ENERGIA": 594,
+    "PROTEINA": "Tr",
+    "LIPIDEOS": "67,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Margarina, com óleo interesterificado, sem sal (65% de lipídeos)",
+    "ENERGIA": 593,
+    "PROTEINA": "Tr",
+    "LIPIDEOS": "67,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Óleo, de babaçu",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Óleo, de canola",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Óleo, de girassol",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Óleo, de milho",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Óleo, de pequi",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Óleo, de soja",
+    "ENERGIA": 884,
+    "PROTEINA": "NA",
+    "LIPIDEOS": 100,
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Abadejo, filé, congelado, assado",
+    "ENERGIA": 112,
+    "PROTEINA": "23,5",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Abadejo, filé, congelado,cozido",
+    "ENERGIA": 91,
+    "PROTEINA": "19,3",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Abadejo, filé, congelado, cru",
+    "ENERGIA": 59,
+    "PROTEINA": "13,1",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Abadejo, filé, congelado, grelhado",
+    "ENERGIA": 130,
+    "PROTEINA": "27,6",
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Atum, conserva em óleo",
+    "ENERGIA": 166,
+    "PROTEINA": "26,2",
+    "LIPIDEOS": 6,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Atum, fresco, cru",
+    "ENERGIA": 118,
+    "PROTEINA": "25,7",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Bacalhau, salgado, cru",
+    "ENERGIA": 136,
+    "PROTEINA": 29,
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Bacalhau, salgado, refogado",
+    "ENERGIA": 140,
+    "PROTEINA": 24,
+    "LIPIDEOS": "3,6",
+    "CARBOIDRATO": "1,2"
+  },
+  {
+    "DESCRICAO": "Cação, posta, com farinha de trigo, frita",
+    "ENERGIA": 208,
+    "PROTEINA": 25,
+    "LIPIDEOS": 10,
+    "CARBOIDRATO": "3,1"
+  },
+  {
+    "DESCRICAO": "Cação, posta, cozida",
+    "ENERGIA": 116,
+    "PROTEINA": "25,6",
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Cação, posta, crua",
+    "ENERGIA": 83,
+    "PROTEINA": "17,9",
+    "LIPIDEOS": "0,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Camarão, Rio Grande, grande, cozido",
+    "ENERGIA": 90,
+    "PROTEINA": 19,
+    "LIPIDEOS": 1,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Camarão, Rio Grande, grande, cru",
+    "ENERGIA": 47,
+    "PROTEINA": 10,
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Camarão, Sete Barbas, sem cabeça, com casca, frito",
+    "ENERGIA": 231,
+    "PROTEINA": "18,4",
+    "LIPIDEOS": "15,6",
+    "CARBOIDRATO": "2,9"
+  },
+  {
+    "DESCRICAO": "Caranguejo, cozido",
+    "ENERGIA": 83,
+    "PROTEINA": "18,5",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corimba, cru",
+    "ENERGIA": 128,
+    "PROTEINA": "17,4",
+    "LIPIDEOS": 6,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corimbatá, assado",
+    "ENERGIA": 261,
+    "PROTEINA": "19,9",
+    "LIPIDEOS": "19,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corimbatá, cozido",
+    "ENERGIA": 239,
+    "PROTEINA": "20,1",
+    "LIPIDEOS": "16,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corvina de água doce, crua",
+    "ENERGIA": 101,
+    "PROTEINA": "18,9",
+    "LIPIDEOS": "2,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corvina do mar, crua",
+    "ENERGIA": 94,
+    "PROTEINA": "18,6",
+    "LIPIDEOS": "1,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corvina grande, assada",
+    "ENERGIA": 147,
+    "PROTEINA": "26,8",
+    "LIPIDEOS": "3,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Corvina grande, cozida",
+    "ENERGIA": 100,
+    "PROTEINA": "23,4",
+    "LIPIDEOS": "2,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Dourada de água doce, fresca",
+    "ENERGIA": 131,
+    "PROTEINA": "18,8",
+    "LIPIDEOS": "5,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lambari, congelado, cru",
+    "ENERGIA": 131,
+    "PROTEINA": "16,8",
+    "LIPIDEOS": "6,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lambari, congelado, frito",
+    "ENERGIA": 327,
+    "PROTEINA": "28,4",
+    "LIPIDEOS": "22,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lambari, fresco, cru",
+    "ENERGIA": 152,
+    "PROTEINA": "15,7",
+    "LIPIDEOS": "9,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Manjuba, com farinha de trigo, frita",
+    "ENERGIA": 344,
+    "PROTEINA": "23,5",
+    "LIPIDEOS": "22,6",
+    "CARBOIDRATO": "10,2"
+  },
+  {
+    "DESCRICAO": "Manjuba, frita",
+    "ENERGIA": 349,
+    "PROTEINA": "30,1",
+    "LIPIDEOS": "24,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Merluza, filé, assado",
+    "ENERGIA": 122,
+    "PROTEINA": "26,6",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Merluza, filé, cru",
+    "ENERGIA": 89,
+    "PROTEINA": "16,6",
+    "LIPIDEOS": 2,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Merluza, filé, frito",
+    "ENERGIA": 192,
+    "PROTEINA": "26,9",
+    "LIPIDEOS": "8,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pescada, branca, crua",
+    "ENERGIA": 111,
+    "PROTEINA": "16,3",
+    "LIPIDEOS": "4,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pescada, branca, frita",
+    "ENERGIA": 223,
+    "PROTEINA": "27,4",
+    "LIPIDEOS": "11,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pescada, filé, com farinha de trigo, frito",
+    "ENERGIA": 283,
+    "PROTEINA": "21,4",
+    "LIPIDEOS": "19,1",
+    "CARBOIDRATO": 5
+  },
+  {
+    "DESCRICAO": "Pescada, filé, cru",
+    "ENERGIA": 107,
+    "PROTEINA": "16,7",
+    "LIPIDEOS": 4,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pescada, filé, frito",
+    "ENERGIA": 154,
+    "PROTEINA": "28,6",
+    "LIPIDEOS": "3,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pescada, filé, molho escabeche",
+    "ENERGIA": 142,
+    "PROTEINA": "11,8",
+    "LIPIDEOS": 8,
+    "CARBOIDRATO": 5
+  },
+  {
+    "DESCRICAO": "Pescadinha, crua",
+    "ENERGIA": 76,
+    "PROTEINA": "15,5",
+    "LIPIDEOS": "1,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pintado, assado",
+    "ENERGIA": 192,
+    "PROTEINA": "36,5",
+    "LIPIDEOS": 4,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pintado, cru",
+    "ENERGIA": 91,
+    "PROTEINA": "18,6",
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Pintado, grelhado",
+    "ENERGIA": 152,
+    "PROTEINA": "30,8",
+    "LIPIDEOS": "2,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porquinho, cru",
+    "ENERGIA": 93,
+    "PROTEINA": "20,5",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Salmão, filé, com pele, fresco,  grelhado",
+    "ENERGIA": 229,
+    "PROTEINA": "23,9",
+    "LIPIDEOS": 14,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Salmão, sem pele, fresco, cru",
+    "ENERGIA": 170,
+    "PROTEINA": "19,3",
+    "LIPIDEOS": "9,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Salmão, sem pele, fresco, grelhado",
+    "ENERGIA": 243,
+    "PROTEINA": "26,1",
+    "LIPIDEOS": "14,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Sardinha, assada",
+    "ENERGIA": 164,
+    "PROTEINA": "32,2",
+    "LIPIDEOS": 3,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Sardinha, conserva em óleo",
+    "ENERGIA": 285,
+    "PROTEINA": "15,9",
+    "LIPIDEOS": 24,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Sardinha, frita",
+    "ENERGIA": 257,
+    "PROTEINA": "33,4",
+    "LIPIDEOS": "12,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Sardinha, inteira, crua",
+    "ENERGIA": 114,
+    "PROTEINA": "21,1",
+    "LIPIDEOS": "2,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Tucunaré, filé, congelado, cru",
+    "ENERGIA": 88,
+    "PROTEINA": 18,
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Apresuntado",
+    "ENERGIA": 129,
+    "PROTEINA": "13,5",
+    "LIPIDEOS": "6,7",
+    "CARBOIDRATO": "2,9"
+  },
+  {
+    "DESCRICAO": "Caldo de carne, tablete",
+    "ENERGIA": 241,
+    "PROTEINA": "7,8",
+    "LIPIDEOS": "16,6",
+    "CARBOIDRATO": "15,1"
+  },
+  {
+    "DESCRICAO": "Caldo de galinha, tablete",
+    "ENERGIA": 251,
+    "PROTEINA": "6,3",
+    "LIPIDEOS": "20,4",
+    "CARBOIDRATO": "10,6"
+  },
+  {
+    "DESCRICAO": "Carne, bovina, acém, moído, cozido",
+    "ENERGIA": 212,
+    "PROTEINA": "26,7",
+    "LIPIDEOS": "10,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, acém, moído, cru",
+    "ENERGIA": 137,
+    "PROTEINA": "19,4",
+    "LIPIDEOS": "5,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, acém, sem gordura, cozido",
+    "ENERGIA": 215,
+    "PROTEINA": "27,3",
+    "LIPIDEOS": "10,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, acém, sem gordura, cru",
+    "ENERGIA": 144,
+    "PROTEINA": "20,8",
+    "LIPIDEOS": "6,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, almôndegas, cruas",
+    "ENERGIA": 189,
+    "PROTEINA": "12,3",
+    "LIPIDEOS": "11,2",
+    "CARBOIDRATO": "9,8"
+  },
+  {
+    "DESCRICAO": "Carne, bovina, almôndegas, fritas",
+    "ENERGIA": 272,
+    "PROTEINA": "18,2",
+    "LIPIDEOS": "15,8",
+    "CARBOIDRATO": "14,3"
+  },
+  {
+    "DESCRICAO": "Carne, bovina, bucho, cozido",
+    "ENERGIA": 133,
+    "PROTEINA": "21,6",
+    "LIPIDEOS": "4,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, bucho, cru",
+    "ENERGIA": 137,
+    "PROTEINA": "20,5",
+    "LIPIDEOS": "5,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, capa de contra-filé, com gordura, crua",
+    "ENERGIA": 217,
+    "PROTEINA": "19,2",
+    "LIPIDEOS": 15,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, capa de contra-filé, com gordura, grelhada",
+    "ENERGIA": 312,
+    "PROTEINA": "30,7",
+    "LIPIDEOS": 20,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, capa de contra-filé, sem gordura, crua",
+    "ENERGIA": 131,
+    "PROTEINA": "21,5",
+    "LIPIDEOS": "4,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, capa de contra-filé, sem gordura, grelhada",
+    "ENERGIA": 239,
+    "PROTEINA": "35,1",
+    "LIPIDEOS": 10,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, charque, cozido",
+    "ENERGIA": 263,
+    "PROTEINA": "36,4",
+    "LIPIDEOS": "11,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, charque, cru",
+    "ENERGIA": 249,
+    "PROTEINA": "22,7",
+    "LIPIDEOS": "16,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé, à milanesa",
+    "ENERGIA": 352,
+    "PROTEINA": "20,6",
+    "LIPIDEOS": 24,
+    "CARBOIDRATO": "12,2"
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé de costela, cru",
+    "ENERGIA": 202,
+    "PROTEINA": "19,8",
+    "LIPIDEOS": "13,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé de costela, grelhado",
+    "ENERGIA": 275,
+    "PROTEINA": "29,9",
+    "LIPIDEOS": "16,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé, com gordura, cru",
+    "ENERGIA": 206,
+    "PROTEINA": "21,2",
+    "LIPIDEOS": "12,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé, com gordura, grelhado",
+    "ENERGIA": 278,
+    "PROTEINA": "32,4",
+    "LIPIDEOS": "15,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé, sem gordura, cru",
+    "ENERGIA": 157,
+    "PROTEINA": 24,
+    "LIPIDEOS": 6,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, contra-filé, sem gordura, grelhado",
+    "ENERGIA": 194,
+    "PROTEINA": "35,9",
+    "LIPIDEOS": "4,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, costela, assada",
+    "ENERGIA": 373,
+    "PROTEINA": "28,8",
+    "LIPIDEOS": "27,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, costela, crua",
+    "ENERGIA": 358,
+    "PROTEINA": "16,7",
+    "LIPIDEOS": "31,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, coxão duro, sem gordura, cozido",
+    "ENERGIA": 217,
+    "PROTEINA": "31,9",
+    "LIPIDEOS": "8,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, coxão duro, sem gordura, cru",
+    "ENERGIA": 148,
+    "PROTEINA": "21,5",
+    "LIPIDEOS": "6,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, coxão mole, sem gordura, cozido",
+    "ENERGIA": 219,
+    "PROTEINA": "32,4",
+    "LIPIDEOS": "8,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, coxão mole, sem gordura, cru",
+    "ENERGIA": 169,
+    "PROTEINA": "21,2",
+    "LIPIDEOS": "8,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, cupim, assado",
+    "ENERGIA": 330,
+    "PROTEINA": "28,6",
+    "LIPIDEOS": 23,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, cupim, cru",
+    "ENERGIA": 221,
+    "PROTEINA": "19,5",
+    "LIPIDEOS": "15,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, fígado, cru",
+    "ENERGIA": 141,
+    "PROTEINA": "20,7",
+    "LIPIDEOS": "5,4",
+    "CARBOIDRATO": "1,1"
+  },
+  {
+    "DESCRICAO": "Carne, bovina, fígado, grelhado",
+    "ENERGIA": 225,
+    "PROTEINA": "29,9",
+    "LIPIDEOS": 9,
+    "CARBOIDRATO": "4,2"
+  },
+  {
+    "DESCRICAO": "Carne, bovina, filé mingnon, sem gordura, cru",
+    "ENERGIA": 143,
+    "PROTEINA": "21,6",
+    "LIPIDEOS": "5,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, filé mingnon, sem gordura, grelhado",
+    "ENERGIA": 220,
+    "PROTEINA": "32,8",
+    "LIPIDEOS": "8,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, flanco, sem gordura, cozido",
+    "ENERGIA": 196,
+    "PROTEINA": "29,4",
+    "LIPIDEOS": "7,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, flanco, sem gordura, cru",
+    "ENERGIA": 141,
+    "PROTEINA": 20,
+    "LIPIDEOS": "6,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, fraldinha, com gordura, cozida",
+    "ENERGIA": 338,
+    "PROTEINA": "24,2",
+    "LIPIDEOS": 26,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, fraldinha, com gordura, crua",
+    "ENERGIA": 221,
+    "PROTEINA": "17,6",
+    "LIPIDEOS": "16,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, lagarto, cozido",
+    "ENERGIA": 222,
+    "PROTEINA": "32,9",
+    "LIPIDEOS": "9,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, lagarto, cru",
+    "ENERGIA": 135,
+    "PROTEINA": "20,5",
+    "LIPIDEOS": "5,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, língua, cozida",
+    "ENERGIA": 315,
+    "PROTEINA": "21,4",
+    "LIPIDEOS": "24,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, língua, crua",
+    "ENERGIA": 215,
+    "PROTEINA": "17,1",
+    "LIPIDEOS": "15,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, maminha, crua",
+    "ENERGIA": 153,
+    "PROTEINA": "20,9",
+    "LIPIDEOS": 7,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, maminha, grelhada",
+    "ENERGIA": 153,
+    "PROTEINA": "30,7",
+    "LIPIDEOS": "2,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, miolo de alcatra, sem gordura, cru",
+    "ENERGIA": 163,
+    "PROTEINA": "21,6",
+    "LIPIDEOS": "7,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, miolo de alcatra, sem gordura, grelhado",
+    "ENERGIA": 241,
+    "PROTEINA": "31,9",
+    "LIPIDEOS": "11,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, músculo, sem gordura, cozido",
+    "ENERGIA": 194,
+    "PROTEINA": "31,2",
+    "LIPIDEOS": "6,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, músculo, sem gordura, cru",
+    "ENERGIA": 142,
+    "PROTEINA": "21,6",
+    "LIPIDEOS": "5,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, paleta, com gordura, crua",
+    "ENERGIA": 159,
+    "PROTEINA": "21,4",
+    "LIPIDEOS": "7,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, paleta, sem gordura, cozida",
+    "ENERGIA": 194,
+    "PROTEINA": "29,7",
+    "LIPIDEOS": "7,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, paleta, sem gordura, crua",
+    "ENERGIA": 141,
+    "PROTEINA": 21,
+    "LIPIDEOS": "5,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, patinho, sem gordura, cru",
+    "ENERGIA": 133,
+    "PROTEINA": "21,7",
+    "LIPIDEOS": "4,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, patinho, sem gordura, grelhado",
+    "ENERGIA": 219,
+    "PROTEINA": "35,9",
+    "LIPIDEOS": "7,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, peito, sem gordura, cozido",
+    "ENERGIA": 338,
+    "PROTEINA": "22,2",
+    "LIPIDEOS": 27,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, peito, sem gordura, cru",
+    "ENERGIA": 259,
+    "PROTEINA": "17,6",
+    "LIPIDEOS": "20,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, picanha, com gordura, crua",
+    "ENERGIA": 213,
+    "PROTEINA": "18,8",
+    "LIPIDEOS": "14,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, picanha, com gordura, grelhada",
+    "ENERGIA": 289,
+    "PROTEINA": "26,4",
+    "LIPIDEOS": "19,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, picanha, sem gordura, crua",
+    "ENERGIA": 134,
+    "PROTEINA": "21,3",
+    "LIPIDEOS": "4,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, picanha, sem gordura, grelhada",
+    "ENERGIA": 238,
+    "PROTEINA": "31,9",
+    "LIPIDEOS": "11,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, seca, cozida",
+    "ENERGIA": 313,
+    "PROTEINA": "26,9",
+    "LIPIDEOS": "21,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Carne, bovina, seca, crua",
+    "ENERGIA": 313,
+    "PROTEINA": "19,7",
+    "LIPIDEOS": "25,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Coxinha de frango, frita",
+    "ENERGIA": 283,
+    "PROTEINA": "9,6",
+    "LIPIDEOS": "11,8",
+    "CARBOIDRATO": "34,5"
+  },
+  {
+    "DESCRICAO": "Croquete, de carne, cru",
+    "ENERGIA": 246,
+    "PROTEINA": 12,
+    "LIPIDEOS": "15,6",
+    "CARBOIDRATO": "13,9"
+  },
+  {
+    "DESCRICAO": "Croquete, de carne, frito",
+    "ENERGIA": 347,
+    "PROTEINA": "16,9",
+    "LIPIDEOS": "22,7",
+    "CARBOIDRATO": "18,1"
+  },
+  {
+    "DESCRICAO": "Empada de frango, pré-cozida, assada",
+    "ENERGIA": 358,
+    "PROTEINA": "6,9",
+    "LIPIDEOS": "15,6",
+    "CARBOIDRATO": "47,5"
+  },
+  {
+    "DESCRICAO": "Empada, de frango, pré-cozida",
+    "ENERGIA": 377,
+    "PROTEINA": "7,3",
+    "LIPIDEOS": "22,9",
+    "CARBOIDRATO": "35,5"
+  },
+  {
+    "DESCRICAO": "Frango, asa, com pele, crua",
+    "ENERGIA": 213,
+    "PROTEINA": "18,1",
+    "LIPIDEOS": "15,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, caipira, inteiro, com pele, cozido",
+    "ENERGIA": 243,
+    "PROTEINA": "23,9",
+    "LIPIDEOS": "15,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, caipira, inteiro, sem pele, cozido",
+    "ENERGIA": 196,
+    "PROTEINA": "29,6",
+    "LIPIDEOS": "7,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, coração, cru",
+    "ENERGIA": 222,
+    "PROTEINA": "12,6",
+    "LIPIDEOS": "18,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, coração, grelhado",
+    "ENERGIA": 207,
+    "PROTEINA": "22,4",
+    "LIPIDEOS": "12,1",
+    "CARBOIDRATO": "0,6"
+  },
+  {
+    "DESCRICAO": "Frango, coxa, com pele, assada",
+    "ENERGIA": 215,
+    "PROTEINA": "28,5",
+    "LIPIDEOS": "10,4",
+    "CARBOIDRATO": "0,1"
+  },
+  {
+    "DESCRICAO": "Frango, coxa, com pele, crua",
+    "ENERGIA": 161,
+    "PROTEINA": "17,1",
+    "LIPIDEOS": "9,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, coxa, sem pele, cozida",
+    "ENERGIA": 167,
+    "PROTEINA": "26,9",
+    "LIPIDEOS": "5,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, coxa, sem pele, crua",
+    "ENERGIA": 120,
+    "PROTEINA": "17,8",
+    "LIPIDEOS": "4,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, fígado, cru",
+    "ENERGIA": 106,
+    "PROTEINA": "17,6",
+    "LIPIDEOS": "3,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, filé, à milanesa",
+    "ENERGIA": 221,
+    "PROTEINA": "28,5",
+    "LIPIDEOS": "7,8",
+    "CARBOIDRATO": "7,5"
+  },
+  {
+    "DESCRICAO": "Frango, inteiro, com pele, cru",
+    "ENERGIA": 226,
+    "PROTEINA": "16,4",
+    "LIPIDEOS": "17,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, inteiro, sem pele, assado",
+    "ENERGIA": 187,
+    "PROTEINA": 28,
+    "LIPIDEOS": "7,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, inteiro, sem pele, cozido",
+    "ENERGIA": 170,
+    "PROTEINA": 25,
+    "LIPIDEOS": "7,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, inteiro, sem pele, cru",
+    "ENERGIA": 129,
+    "PROTEINA": "20,6",
+    "LIPIDEOS": "4,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, peito, com pele, assado",
+    "ENERGIA": 212,
+    "PROTEINA": "33,4",
+    "LIPIDEOS": "7,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, peito, com pele, cru",
+    "ENERGIA": 149,
+    "PROTEINA": "20,8",
+    "LIPIDEOS": "6,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, peito, sem pele, cozido",
+    "ENERGIA": 163,
+    "PROTEINA": "31,5",
+    "LIPIDEOS": "3,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, peito, sem pele, cru",
+    "ENERGIA": 119,
+    "PROTEINA": "21,5",
+    "LIPIDEOS": 3,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, peito, sem pele, grelhado",
+    "ENERGIA": 159,
+    "PROTEINA": 32,
+    "LIPIDEOS": "2,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, sobrecoxa, com pele, assada",
+    "ENERGIA": 260,
+    "PROTEINA": "28,7",
+    "LIPIDEOS": "15,2",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, sobrecoxa, com pele, crua",
+    "ENERGIA": 255,
+    "PROTEINA": "15,5",
+    "LIPIDEOS": "20,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, sobrecoxa, sem pele, assada",
+    "ENERGIA": 233,
+    "PROTEINA": "29,2",
+    "LIPIDEOS": 12,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Frango, sobrecoxa, sem pele, crua",
+    "ENERGIA": 162,
+    "PROTEINA": "17,6",
+    "LIPIDEOS": "9,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Hambúrguer, bovino, cru",
+    "ENERGIA": 215,
+    "PROTEINA": "13,2",
+    "LIPIDEOS": "16,2",
+    "CARBOIDRATO": "4,2"
+  },
+  {
+    "DESCRICAO": "Hambúrguer, bovino, frito",
+    "ENERGIA": 258,
+    "PROTEINA": 20,
+    "LIPIDEOS": 17,
+    "CARBOIDRATO": "6,3"
+  },
+  {
+    "DESCRICAO": "Hambúrguer, bovino, grelhado",
+    "ENERGIA": 210,
+    "PROTEINA": "13,2",
+    "LIPIDEOS": "12,4",
+    "CARBOIDRATO": "11,3"
+  },
+  {
+    "DESCRICAO": "Lingüiça, frango, crua",
+    "ENERGIA": 218,
+    "PROTEINA": "14,2",
+    "LIPIDEOS": "17,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lingüiça, frango, frita",
+    "ENERGIA": 245,
+    "PROTEINA": "18,3",
+    "LIPIDEOS": "18,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lingüiça, frango, grelhada",
+    "ENERGIA": 244,
+    "PROTEINA": "18,2",
+    "LIPIDEOS": "18,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lingüiça, porco, crua",
+    "ENERGIA": 227,
+    "PROTEINA": "16,1",
+    "LIPIDEOS": "17,6",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lingüiça, porco, frita",
+    "ENERGIA": 280,
+    "PROTEINA": "20,5",
+    "LIPIDEOS": "21,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Lingüiça, porco, grelhada",
+    "ENERGIA": 296,
+    "PROTEINA": "23,2",
+    "LIPIDEOS": "21,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Mortadela",
+    "ENERGIA": 269,
+    "PROTEINA": 12,
+    "LIPIDEOS": "21,6",
+    "CARBOIDRATO": "5,8"
+  },
+  {
+    "DESCRICAO": "Peru, congelado, assado",
+    "ENERGIA": 163,
+    "PROTEINA": "26,2",
+    "LIPIDEOS": "5,7",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Peru, congelado, cru",
+    "ENERGIA": 94,
+    "PROTEINA": "18,1",
+    "LIPIDEOS": "1,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, bisteca, crua",
+    "ENERGIA": 164,
+    "PROTEINA": "21,5",
+    "LIPIDEOS": 8,
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, bisteca, frita",
+    "ENERGIA": 311,
+    "PROTEINA": "33,7",
+    "LIPIDEOS": "18,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, bisteca, grelhada",
+    "ENERGIA": 280,
+    "PROTEINA": "28,9",
+    "LIPIDEOS": "17,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, costela, assada",
+    "ENERGIA": 402,
+    "PROTEINA": "30,2",
+    "LIPIDEOS": "30,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, costela, crua",
+    "ENERGIA": 256,
+    "PROTEINA": 18,
+    "LIPIDEOS": "19,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, lombo, assado",
+    "ENERGIA": 210,
+    "PROTEINA": "35,7",
+    "LIPIDEOS": "6,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, lombo, cru",
+    "ENERGIA": 176,
+    "PROTEINA": "22,6",
+    "LIPIDEOS": "8,8",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, orelha, salgada, crua",
+    "ENERGIA": 258,
+    "PROTEINA": "18,5",
+    "LIPIDEOS": "19,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, pernil, assado",
+    "ENERGIA": 262,
+    "PROTEINA": "32,1",
+    "LIPIDEOS": "13,9",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, pernil, cru",
+    "ENERGIA": 186,
+    "PROTEINA": "20,1",
+    "LIPIDEOS": "11,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Porco, rabo, salgado, cru",
+    "ENERGIA": 377,
+    "PROTEINA": "15,6",
+    "LIPIDEOS": "34,5",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Presunto, com capa de gordura",
+    "ENERGIA": 128,
+    "PROTEINA": "14,4",
+    "LIPIDEOS": "6,8",
+    "CARBOIDRATO": "1,4"
+  },
+  {
+    "DESCRICAO": "Presunto, sem capa de gordura",
+    "ENERGIA": 94,
+    "PROTEINA": "14,3",
+    "LIPIDEOS": "2,7",
+    "CARBOIDRATO": "2,1"
+  },
+  {
+    "DESCRICAO": "Quibe, assado",
+    "ENERGIA": 136,
+    "PROTEINA": "14,6",
+    "LIPIDEOS": "2,7",
+    "CARBOIDRATO": "12,9"
+  },
+  {
+    "DESCRICAO": "Quibe, cru",
+    "ENERGIA": 109,
+    "PROTEINA": "12,4",
+    "LIPIDEOS": "1,7",
+    "CARBOIDRATO": "10,8"
+  },
+  {
+    "DESCRICAO": "Quibe, frito",
+    "ENERGIA": 254,
+    "PROTEINA": "14,9",
+    "LIPIDEOS": "15,8",
+    "CARBOIDRATO": "12,3"
+  },
+  {
+    "DESCRICAO": "Salame",
+    "ENERGIA": 398,
+    "PROTEINA": "25,8",
+    "LIPIDEOS": "30,6",
+    "CARBOIDRATO": "2,9"
+  },
+  {
+    "DESCRICAO": "Toucinho, cru",
+    "ENERGIA": 593,
+    "PROTEINA": "11,5",
+    "LIPIDEOS": "60,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Toucinho, frito",
+    "ENERGIA": 697,
+    "PROTEINA": "27,3",
+    "LIPIDEOS": "64,3",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Bebida láctea, pêssego",
+    "ENERGIA": 55,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "1,9",
+    "CARBOIDRATO": "7,6"
+  },
+  {
+    "DESCRICAO": "Creme de Leite",
+    "ENERGIA": 221,
+    "PROTEINA": "1,5",
+    "LIPIDEOS": "22,5",
+    "CARBOIDRATO": "4,5"
+  },
+  {
+    "DESCRICAO": "Iogurte, natural",
+    "ENERGIA": 51,
+    "PROTEINA": "4,1",
+    "LIPIDEOS": 3,
+    "CARBOIDRATO": "1,9"
+  },
+  {
+    "DESCRICAO": "Iogurte, natural, desnatado",
+    "ENERGIA": 41,
+    "PROTEINA": "3,8",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "5,8"
+  },
+  {
+    "DESCRICAO": "Iogurte, sabor abacaxi",
+    "ENERGIA": "*",
+    "PROTEINA": "*",
+    "LIPIDEOS": "*",
+    "CARBOIDRATO": "*"
+  },
+  {
+    "DESCRICAO": "Iogurte, sabor morango",
+    "ENERGIA": 70,
+    "PROTEINA": "2,7",
+    "LIPIDEOS": "2,3",
+    "CARBOIDRATO": "9,7"
+  },
+  {
+    "DESCRICAO": "Iogurte, sabor pêssego",
+    "ENERGIA": 68,
+    "PROTEINA": "2,5",
+    "LIPIDEOS": "2,3",
+    "CARBOIDRATO": "9,4"
+  },
+  {
+    "DESCRICAO": "Leite, condensado",
+    "ENERGIA": 313,
+    "PROTEINA": "7,7",
+    "LIPIDEOS": "6,7",
+    "CARBOIDRATO": 57
+  },
+  {
+    "DESCRICAO": "Leite, de cabra",
+    "ENERGIA": 66,
+    "PROTEINA": "3,1",
+    "LIPIDEOS": "3,8",
+    "CARBOIDRATO": "5,2"
+  },
+  {
+    "DESCRICAO": "Leite, de vaca, achocolatado",
+    "ENERGIA": 83,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "2,2",
+    "CARBOIDRATO": "14,2"
+  },
+  {
+    "DESCRICAO": "Leite, de vaca, desnatado, pó",
+    "ENERGIA": 362,
+    "PROTEINA": "34,7",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": 53
+  },
+  {
+    "DESCRICAO": "Leite, de vaca, desnatado, UHT",
+    "ENERGIA": "*",
+    "PROTEINA": "*",
+    "LIPIDEOS": "*",
+    "CARBOIDRATO": "*"
+  },
+  {
+    "DESCRICAO": "Leite, de vaca, integral",
+    "ENERGIA": "*",
+    "PROTEINA": "*",
+    "LIPIDEOS": "*",
+    "CARBOIDRATO": "*"
+  },
+  {
+    "DESCRICAO": "Leite, de vaca, integral, pó",
+    "ENERGIA": 497,
+    "PROTEINA": "25,4",
+    "LIPIDEOS": "26,9",
+    "CARBOIDRATO": "39,2"
+  },
+  {
+    "DESCRICAO": "Leite, fermentado",
+    "ENERGIA": 70,
+    "PROTEINA": "1,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "15,7"
+  },
+  {
+    "DESCRICAO": "Queijo, minas, frescal",
+    "ENERGIA": 264,
+    "PROTEINA": "17,4",
+    "LIPIDEOS": "20,2",
+    "CARBOIDRATO": "3,2"
+  },
+  {
+    "DESCRICAO": "Queijo, minas, meia cura",
+    "ENERGIA": 321,
+    "PROTEINA": "21,2",
+    "LIPIDEOS": "24,6",
+    "CARBOIDRATO": "3,6"
+  },
+  {
+    "DESCRICAO": "Queijo, mozarela",
+    "ENERGIA": 330,
+    "PROTEINA": "22,6",
+    "LIPIDEOS": "25,2",
+    "CARBOIDRATO": 3
+  },
+  {
+    "DESCRICAO": "Queijo, parmesão",
+    "ENERGIA": 453,
+    "PROTEINA": "35,6",
+    "LIPIDEOS": "33,5",
+    "CARBOIDRATO": "1,7"
+  },
+  {
+    "DESCRICAO": "Queijo, pasteurizado",
+    "ENERGIA": 303,
+    "PROTEINA": "9,4",
+    "LIPIDEOS": "27,4",
+    "CARBOIDRATO": "5,7"
+  },
+  {
+    "DESCRICAO": "Descrição dos alimentos",
+    "ENERGIA": "(kcal)",
+    "PROTEINA": "(g)",
+    "LIPIDEOS": "(g)",
+    "CARBOIDRATO": "(g)"
+  },
+  {
+    "DESCRICAO": "Queijo, petit suisse, morango",
+    "ENERGIA": 121,
+    "PROTEINA": "5,8",
+    "LIPIDEOS": "2,8",
+    "CARBOIDRATO": "18,5"
+  },
+  {
+    "DESCRICAO": "Queijo, prato",
+    "ENERGIA": 360,
+    "PROTEINA": "22,7",
+    "LIPIDEOS": "29,1",
+    "CARBOIDRATO": "1,9"
+  },
+  {
+    "DESCRICAO": "Queijo, requeijão, cremoso",
+    "ENERGIA": 257,
+    "PROTEINA": "9,6",
+    "LIPIDEOS": "23,4",
+    "CARBOIDRATO": "2,4"
+  },
+  {
+    "DESCRICAO": "Queijo, ricota",
+    "ENERGIA": 140,
+    "PROTEINA": "12,6",
+    "LIPIDEOS": "8,1",
+    "CARBOIDRATO": "3,8"
+  },
+  {
+    "DESCRICAO": "Bebida isotônica, sabores variados",
+    "ENERGIA": 26,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "6,4"
+  },
+  {
+    "DESCRICAO": "Café, infusão 10%",
+    "ENERGIA": 9,
+    "PROTEINA": "0,7",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "1,5"
+  },
+  {
+    "DESCRICAO": "Cana, aguardente 1",
+    "ENERGIA": 216,
+    "PROTEINA": "",
+    "LIPIDEOS": "",
+    "CARBOIDRATO": ""
+  },
+  {
+    "DESCRICAO": "Cana, caldo de",
+    "ENERGIA": 65,
+    "PROTEINA": "Tr",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "18,2"
+  },
+  {
+    "DESCRICAO": "Cerveja, pilsen 2",
+    "ENERGIA": 41,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "3,3"
+  },
+  {
+    "DESCRICAO": "Chá, erva-doce, infusão 5%",
+    "ENERGIA": 1,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "0,4"
+  },
+  {
+    "DESCRICAO": "Chá, mate, infusão 5%",
+    "ENERGIA": 3,
+    "PROTEINA": 0,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "0,6"
+  },
+  {
+    "DESCRICAO": "Chá, preto, infusão 5%",
+    "ENERGIA": 2,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "0,6"
+  },
+  {
+    "DESCRICAO": "Coco, água de",
+    "ENERGIA": 22,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "5,3"
+  },
+  {
+    "DESCRICAO": "Refrigerante, tipo água tônica",
+    "ENERGIA": 31,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": 8
+  },
+  {
+    "DESCRICAO": "Refrigerante, tipo cola",
+    "ENERGIA": 34,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "8,7"
+  },
+  {
+    "DESCRICAO": "Refrigerante, tipo guaraná",
+    "ENERGIA": 39,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": 10
+  },
+  {
+    "DESCRICAO": "Refrigerante, tipo laranja",
+    "ENERGIA": 46,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "11,8"
+  },
+  {
+    "DESCRICAO": "Refrigerante, tipo limão",
+    "ENERGIA": 40,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "10,3"
+  },
+  {
+    "DESCRICAO": "Omelete, de queijo",
+    "ENERGIA": 268,
+    "PROTEINA": "15,6",
+    "LIPIDEOS": 22,
+    "CARBOIDRATO": "0,4"
+  },
+  {
+    "DESCRICAO": "Ovo, de codorna, inteiro, cru",
+    "ENERGIA": 177,
+    "PROTEINA": "13,7",
+    "LIPIDEOS": "12,7",
+    "CARBOIDRATO": "0,8"
+  },
+  {
+    "DESCRICAO": "Ovo, de galinha, clara, cozida/10minutos",
+    "ENERGIA": 59,
+    "PROTEINA": "13,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Ovo, de galinha, gema, cozida/10minutos",
+    "ENERGIA": 353,
+    "PROTEINA": "15,9",
+    "LIPIDEOS": "30,8",
+    "CARBOIDRATO": "1,6"
+  },
+  {
+    "DESCRICAO": "Ovo, de galinha, inteiro, cozido/10minutos",
+    "ENERGIA": 146,
+    "PROTEINA": "13,3",
+    "LIPIDEOS": "9,5",
+    "CARBOIDRATO": "0,6"
+  },
+  {
+    "DESCRICAO": "Ovo, de galinha, inteiro, cru",
+    "ENERGIA": 143,
+    "PROTEINA": 13,
+    "LIPIDEOS": "8,9",
+    "CARBOIDRATO": "1,6"
+  },
+  {
+    "DESCRICAO": "Ovo, de galinha, inteiro, frito",
+    "ENERGIA": 240,
+    "PROTEINA": "15,6",
+    "LIPIDEOS": "18,6",
+    "CARBOIDRATO": "1,2"
+  },
+  {
+    "DESCRICAO": "Achocolatado, pó",
+    "ENERGIA": 401,
+    "PROTEINA": "4,2",
+    "LIPIDEOS": "2,2",
+    "CARBOIDRATO": "91,2"
+  },
+  {
+    "DESCRICAO": "Açúcar, cristal",
+    "ENERGIA": 387,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "99,6"
+  },
+  {
+    "DESCRICAO": "Açúcar, mascavo",
+    "ENERGIA": 369,
+    "PROTEINA": "0,8",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "94,5"
+  },
+  {
+    "DESCRICAO": "Açúcar, refinado",
+    "ENERGIA": 387,
+    "PROTEINA": "0,3",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "99,5"
+  },
+  {
+    "DESCRICAO": "Chocolate, ao leite",
+    "ENERGIA": 540,
+    "PROTEINA": "7,2",
+    "LIPIDEOS": "30,3",
+    "CARBOIDRATO": "59,6"
+  },
+  {
+    "DESCRICAO": "Chocolate, ao leite, com castanha do Pará",
+    "ENERGIA": 559,
+    "PROTEINA": "7,4",
+    "LIPIDEOS": "34,2",
+    "CARBOIDRATO": "55,4"
+  },
+  {
+    "DESCRICAO": "Chocolate, ao leite, dietético",
+    "ENERGIA": 557,
+    "PROTEINA": "6,9",
+    "LIPIDEOS": "33,8",
+    "CARBOIDRATO": "56,3"
+  },
+  {
+    "DESCRICAO": "Chocolate, meio amargo",
+    "ENERGIA": 475,
+    "PROTEINA": "4,9",
+    "LIPIDEOS": "29,9",
+    "CARBOIDRATO": "62,4"
+  },
+  {
+    "DESCRICAO": "Cocada branca",
+    "ENERGIA": 449,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": "13,6",
+    "CARBOIDRATO": "81,4"
+  },
+  {
+    "DESCRICAO": "Doce, de abóbora, cremoso",
+    "ENERGIA": 199,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "54,6"
+  },
+  {
+    "DESCRICAO": "Doce, de leite, cremoso",
+    "ENERGIA": 306,
+    "PROTEINA": "5,5",
+    "LIPIDEOS": 6,
+    "CARBOIDRATO": "59,5"
+  },
+  {
+    "DESCRICAO": "Geléia, mocotó, natural",
+    "ENERGIA": 106,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "24,2"
+  },
+  {
+    "DESCRICAO": "Glicose de milho",
+    "ENERGIA": 292,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "79,4"
+  },
+  {
+    "DESCRICAO": "Maria mole",
+    "ENERGIA": 301,
+    "PROTEINA": "3,8",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "73,6"
+  },
+  {
+    "DESCRICAO": "Maria mole, coco queimado",
+    "ENERGIA": 307,
+    "PROTEINA": "3,9",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "75,1"
+  },
+  {
+    "DESCRICAO": "Marmelada",
+    "ENERGIA": 257,
+    "PROTEINA": "0,4",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "70,8"
+  },
+  {
+    "DESCRICAO": "Mel, de abelha",
+    "ENERGIA": 309,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": 84
+  },
+  {
+    "DESCRICAO": "Melado",
+    "ENERGIA": 297,
+    "PROTEINA": 0,
+    "LIPIDEOS": 0,
+    "CARBOIDRATO": "76,6"
+  },
+  {
+    "DESCRICAO": "Quindim",
+    "ENERGIA": 411,
+    "PROTEINA": "4,7",
+    "LIPIDEOS": "24,4",
+    "CARBOIDRATO": "46,3"
+  },
+  {
+    "DESCRICAO": "Rapadura",
+    "ENERGIA": 352,
+    "PROTEINA": 1,
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "90,8"
+  },
+  {
+    "DESCRICAO": "Café, pó, torrado",
+    "ENERGIA": 419,
+    "PROTEINA": "14,7",
+    "LIPIDEOS": "11,9",
+    "CARBOIDRATO": "65,8"
+  },
+  {
+    "DESCRICAO": "Capuccino, pó",
+    "ENERGIA": 417,
+    "PROTEINA": "11,3",
+    "LIPIDEOS": "8,6",
+    "CARBOIDRATO": "73,6"
+  },
+  {
+    "DESCRICAO": "Fermento em pó, químico",
+    "ENERGIA": 90,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "0,1",
+    "CARBOIDRATO": "43,9"
+  },
+  {
+    "DESCRICAO": "Fermento, biológico, levedura, tablete",
+    "ENERGIA": 90,
+    "PROTEINA": 17,
+    "LIPIDEOS": "1,5",
+    "CARBOIDRATO": "7,7"
+  },
+  {
+    "DESCRICAO": "Gelatina, sabores variados, pó",
+    "ENERGIA": 380,
+    "PROTEINA": "8,9",
+    "LIPIDEOS": "Tr",
+    "CARBOIDRATO": "89,2"
+  },
+  {
+    "DESCRICAO": "Sal, dietético",
+    "ENERGIA": "NA",
+    "PROTEINA": "NA",
+    "LIPIDEOS": "NA",
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Sal, grosso",
+    "ENERGIA": "NA",
+    "PROTEINA": "NA",
+    "LIPIDEOS": "NA",
+    "CARBOIDRATO": "NA"
+  },
+  {
+    "DESCRICAO": "Shoyu",
+    "ENERGIA": 61,
+    "PROTEINA": "3,3",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "11,6"
+  },
+  {
+    "DESCRICAO": "Tempero a base de sal",
+    "ENERGIA": 21,
+    "PROTEINA": "2,7",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "2,1"
+  },
+  {
+    "DESCRICAO": "Azeitona, preta, conserva",
+    "ENERGIA": 194,
+    "PROTEINA": "1,2",
+    "LIPIDEOS": "20,3",
+    "CARBOIDRATO": "5,5"
+  },
+  {
+    "DESCRICAO": "Azeitona, verde, conserva",
+    "ENERGIA": 137,
+    "PROTEINA": "0,9",
+    "LIPIDEOS": "14,2",
+    "CARBOIDRATO": "4,1"
+  },
+  {
+    "DESCRICAO": "Chantilly, spray, com gordura vegetal",
+    "ENERGIA": 315,
+    "PROTEINA": "0,5",
+    "LIPIDEOS": "27,3",
+    "CARBOIDRATO": "16,9"
+  },
+  {
+    "DESCRICAO": "Leite, de coco",
+    "ENERGIA": 166,
+    "PROTEINA": 1,
+    "LIPIDEOS": "18,4",
+    "CARBOIDRATO": "2,2"
+  },
+  {
+    "DESCRICAO": "Maionese, tradicional com ovos",
+    "ENERGIA": 302,
+    "PROTEINA": "0,6",
+    "LIPIDEOS": "30,5",
+    "CARBOIDRATO": "7,9"
+  },
+  {
+    "DESCRICAO": "Acarajé",
+    "ENERGIA": 289,
+    "PROTEINA": "8,3",
+    "LIPIDEOS": "19,9",
+    "CARBOIDRATO": "19,1"
+  },
+  {
+    "DESCRICAO": "Arroz carreteiro",
+    "ENERGIA": 154,
+    "PROTEINA": "10,8",
+    "LIPIDEOS": "7,1",
+    "CARBOIDRATO": "11,6"
+  },
+  {
+    "DESCRICAO": "Baião de dois, arroz e feijão-de-corda",
+    "ENERGIA": 136,
+    "PROTEINA": "6,2",
+    "LIPIDEOS": "3,2",
+    "CARBOIDRATO": "20,4"
+  },
+  {
+    "DESCRICAO": "Barreado",
+    "ENERGIA": 165,
+    "PROTEINA": "18,3",
+    "LIPIDEOS": "9,5",
+    "CARBOIDRATO": "0,2"
+  },
+  {
+    "DESCRICAO": "Bife à cavalo, com contra filé",
+    "ENERGIA": 291,
+    "PROTEINA": "23,7",
+    "LIPIDEOS": "21,1",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Bolinho de arroz",
+    "ENERGIA": 274,
+    "PROTEINA": 8,
+    "LIPIDEOS": "8,3",
+    "CARBOIDRATO": "41,7"
+  },
+  {
+    "DESCRICAO": "Camarão à baiana",
+    "ENERGIA": 101,
+    "PROTEINA": "7,9",
+    "LIPIDEOS": 6,
+    "CARBOIDRATO": "3,2"
+  },
+  {
+    "DESCRICAO": "Charuto, de repolho",
+    "ENERGIA": 78,
+    "PROTEINA": "6,8",
+    "LIPIDEOS": "1,1",
+    "CARBOIDRATO": "10,1"
+  },
+  {
+    "DESCRICAO": "Cuscuz, de milho, cozido com sal",
+    "ENERGIA": 113,
+    "PROTEINA": "2,2",
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": "25,3"
+  },
+  {
+    "DESCRICAO": "Cuscuz, paulista",
+    "ENERGIA": 142,
+    "PROTEINA": "2,6",
+    "LIPIDEOS": "4,6",
+    "CARBOIDRATO": "22,5"
+  },
+  {
+    "DESCRICAO": "Cuxá, molho",
+    "ENERGIA": 80,
+    "PROTEINA": "5,6",
+    "LIPIDEOS": "3,6",
+    "CARBOIDRATO": "5,7"
+  },
+  {
+    "DESCRICAO": "Dobradinha",
+    "ENERGIA": 125,
+    "PROTEINA": "19,8",
+    "LIPIDEOS": "4,4",
+    "CARBOIDRATO": 0
+  },
+  {
+    "DESCRICAO": "Estrogonofe de carne",
+    "ENERGIA": 173,
+    "PROTEINA": 15,
+    "LIPIDEOS": "10,8",
+    "CARBOIDRATO": 3
+  },
+  {
+    "DESCRICAO": "Estrogonofe de frango",
+    "ENERGIA": 157,
+    "PROTEINA": "17,6",
+    "LIPIDEOS": 8,
+    "CARBOIDRATO": "2,6"
+  },
+  {
+    "DESCRICAO": "Feijão tropeiro mineiro",
+    "ENERGIA": 152,
+    "PROTEINA": "10,2",
+    "LIPIDEOS": "6,8",
+    "CARBOIDRATO": "19,6"
+  },
+  {
+    "DESCRICAO": "Frango, com açafrão",
+    "ENERGIA": 113,
+    "PROTEINA": "9,7",
+    "LIPIDEOS": "6,2",
+    "CARBOIDRATO": "4,1"
+  },
+  {
+    "DESCRICAO": "Macarrão, molho bolognesa",
+    "ENERGIA": 120,
+    "PROTEINA": "4,9",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": "22,5"
+  },
+  {
+    "DESCRICAO": "Maniçoba",
+    "ENERGIA": 134,
+    "PROTEINA": 10,
+    "LIPIDEOS": "8,7",
+    "CARBOIDRATO": "3,4"
+  },
+  {
+    "DESCRICAO": "Quibebe",
+    "ENERGIA": 86,
+    "PROTEINA": "8,6",
+    "LIPIDEOS": "2,7",
+    "CARBOIDRATO": "6,6"
+  },
+  {
+    "DESCRICAO": "Salada, de legumes, com maionese",
+    "ENERGIA": 96,
+    "PROTEINA": "1,1",
+    "LIPIDEOS": 7,
+    "CARBOIDRATO": "8,9"
+  },
+  {
+    "DESCRICAO": "Salada, de legumes, cozida no vapor",
+    "ENERGIA": 35,
+    "PROTEINA": 2,
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "7,1"
+  },
+  {
+    "DESCRICAO": "Salpicão, de frango",
+    "ENERGIA": 148,
+    "PROTEINA": "13,9",
+    "LIPIDEOS": "7,8",
+    "CARBOIDRATO": "4,6"
+  },
+  {
+    "DESCRICAO": "Sarapatel",
+    "ENERGIA": 123,
+    "PROTEINA": "18,5",
+    "LIPIDEOS": "4,4",
+    "CARBOIDRATO": "1,1"
+  },
+  {
+    "DESCRICAO": "Tabule",
+    "ENERGIA": 57,
+    "PROTEINA": 2,
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "10,6"
+  },
+  {
+    "DESCRICAO": "Tacacá",
+    "ENERGIA": 47,
+    "PROTEINA": 7,
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "3,4"
+  },
+  {
+    "DESCRICAO": "Tapioca, com manteiga",
+    "ENERGIA": 348,
+    "PROTEINA": "0,1",
+    "LIPIDEOS": "10,9",
+    "CARBOIDRATO": "63,6"
+  },
+  {
+    "DESCRICAO": "Tucupi, com pimenta-de-cheiro",
+    "ENERGIA": 27,
+    "PROTEINA": "2,1",
+    "LIPIDEOS": "0,3",
+    "CARBOIDRATO": "4,7"
+  },
+  {
+    "DESCRICAO": "Vaca atolada",
+    "ENERGIA": 145,
+    "PROTEINA": "5,1",
+    "LIPIDEOS": "9,3",
+    "CARBOIDRATO": "10,1"
+  },
+  {
+    "DESCRICAO": "Vatapá",
+    "ENERGIA": 255,
+    "PROTEINA": 6,
+    "LIPIDEOS": "23,2",
+    "CARBOIDRATO": "9,7"
+  },
+  {
+    "DESCRICAO": "Virado à paulista",
+    "ENERGIA": 307,
+    "PROTEINA": "10,2",
+    "LIPIDEOS": "25,6",
+    "CARBOIDRATO": "14,1"
+  },
+  {
+    "DESCRICAO": "Yakisoba",
+    "ENERGIA": 113,
+    "PROTEINA": "7,5",
+    "LIPIDEOS": "2,6",
+    "CARBOIDRATO": "18,3"
+  },
+  {
+    "DESCRICAO": "Amendoim, grão, cru",
+    "ENERGIA": 544,
+    "PROTEINA": "27,2",
+    "LIPIDEOS": "43,9",
+    "CARBOIDRATO": "20,3"
+  },
+  {
+    "DESCRICAO": "Amendoim, torrado, salgado",
+    "ENERGIA": 606,
+    "PROTEINA": "22,5",
+    "LIPIDEOS": 54,
+    "CARBOIDRATO": "18,7"
+  },
+  {
+    "DESCRICAO": "Ervilha, em vagem",
+    "ENERGIA": 88,
+    "PROTEINA": "7,5",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "14,2"
+  },
+  {
+    "DESCRICAO": "Ervilha, enlatada, drenada",
+    "ENERGIA": 74,
+    "PROTEINA": "4,6",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "13,4"
+  },
+  {
+    "DESCRICAO": "Feijão, carioca, cozido",
+    "ENERGIA": 76,
+    "PROTEINA": "4,8",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "13,6"
+  },
+  {
+    "DESCRICAO": "Feijão, carioca, cru",
+    "ENERGIA": 329,
+    "PROTEINA": 20,
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": "61,2"
+  },
+  {
+    "DESCRICAO": "Feijão, fradinho, cozido",
+    "ENERGIA": 78,
+    "PROTEINA": "5,1",
+    "LIPIDEOS": "0,6",
+    "CARBOIDRATO": "13,5"
+  },
+  {
+    "DESCRICAO": "Feijão, fradinho, cru",
+    "ENERGIA": 339,
+    "PROTEINA": "20,2",
+    "LIPIDEOS": "2,4",
+    "CARBOIDRATO": "61,2"
+  },
+  {
+    "DESCRICAO": "Feijão, jalo, cozido",
+    "ENERGIA": 93,
+    "PROTEINA": "6,1",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "16,5"
+  },
+  {
+    "DESCRICAO": "Feijão, jalo, cru",
+    "ENERGIA": 328,
+    "PROTEINA": "20,1",
+    "LIPIDEOS": "0,9",
+    "CARBOIDRATO": "61,5"
+  },
+  {
+    "DESCRICAO": "Feijão, preto, cozido",
+    "ENERGIA": 77,
+    "PROTEINA": "4,5",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": 14
+  },
+  {
+    "DESCRICAO": "Feijão, preto, cru",
+    "ENERGIA": 324,
+    "PROTEINA": "21,3",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "58,8"
+  },
+  {
+    "DESCRICAO": "Feijão, rajado, cozido",
+    "ENERGIA": 85,
+    "PROTEINA": "5,5",
+    "LIPIDEOS": "0,4",
+    "CARBOIDRATO": "15,3"
+  },
+  {
+    "DESCRICAO": "Feijão, rajado, cru",
+    "ENERGIA": 326,
+    "PROTEINA": "17,3",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": "62,9"
+  },
+  {
+    "DESCRICAO": "Feijão, rosinha, cozido",
+    "ENERGIA": 68,
+    "PROTEINA": "4,5",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "11,8"
+  },
+  {
+    "DESCRICAO": "Feijão, rosinha, cru",
+    "ENERGIA": 337,
+    "PROTEINA": "20,9",
+    "LIPIDEOS": "1,3",
+    "CARBOIDRATO": "62,2"
+  },
+  {
+    "DESCRICAO": "Feijão, roxo, cozido",
+    "ENERGIA": 77,
+    "PROTEINA": "5,7",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "12,9"
+  },
+  {
+    "DESCRICAO": "Feijão, roxo, cru",
+    "ENERGIA": 331,
+    "PROTEINA": "22,2",
+    "LIPIDEOS": "1,2",
+    "CARBOIDRATO": 60
+  },
+  {
+    "DESCRICAO": "Grão-de-bico, cru",
+    "ENERGIA": 355,
+    "PROTEINA": "21,2",
+    "LIPIDEOS": "5,4",
+    "CARBOIDRATO": "57,9"
+  },
+  {
+    "DESCRICAO": "Guandu, cru",
+    "ENERGIA": 344,
+    "PROTEINA": 19,
+    "LIPIDEOS": "2,1",
+    "CARBOIDRATO": 64
+  },
+  {
+    "DESCRICAO": "Lentilha, cozida",
+    "ENERGIA": 93,
+    "PROTEINA": "6,3",
+    "LIPIDEOS": "0,5",
+    "CARBOIDRATO": "16,3"
+  },
+  {
+    "DESCRICAO": "Lentilha, crua",
+    "ENERGIA": 339,
+    "PROTEINA": "23,2",
+    "LIPIDEOS": "0,8",
+    "CARBOIDRATO": 62
+  },
+  {
+    "DESCRICAO": "Paçoca, amendoim",
+    "ENERGIA": 487,
+    "PROTEINA": 16,
+    "LIPIDEOS": "26,1",
+    "CARBOIDRATO": "52,4"
+  },
+  {
+    "DESCRICAO": "Pé-de-moleque, amendoim",
+    "ENERGIA": 503,
+    "PROTEINA": "13,2",
+    "LIPIDEOS": 28,
+    "CARBOIDRATO": "54,7"
+  },
+  {
+    "DESCRICAO": "Soja, farinha",
+    "ENERGIA": 404,
+    "PROTEINA": 36,
+    "LIPIDEOS": "14,6",
+    "CARBOIDRATO": "38,4"
+  },
+  {
+    "DESCRICAO": "Soja, extrato solúvel, natural, fluido",
+    "ENERGIA": 39,
+    "PROTEINA": "2,4",
+    "LIPIDEOS": "1,6",
+    "CARBOIDRATO": "4,3"
+  },
+  {
+    "DESCRICAO": "Soja, extrato solúvel, pó",
+    "ENERGIA": 459,
+    "PROTEINA": "35,7",
+    "LIPIDEOS": "26,2",
+    "CARBOIDRATO": "28,5"
+  },
+  {
+    "DESCRICAO": "Soja, queijo (tofu)",
+    "ENERGIA": 64,
+    "PROTEINA": "6,6",
+    "LIPIDEOS": 4,
+    "CARBOIDRATO": "2,1"
+  },
+  {
+    "DESCRICAO": "Tremoço, cru",
+    "ENERGIA": 381,
+    "PROTEINA": "33,6",
+    "LIPIDEOS": "10,3",
+    "CARBOIDRATO": "43,8"
+  },
+  {
+    "DESCRICAO": "Tremoço, em conserva",
+    "ENERGIA": 121,
+    "PROTEINA": "11,1",
+    "LIPIDEOS": "3,8",
+    "CARBOIDRATO": "12,4"
+  },
+  {
+    "DESCRICAO": "Amêndoa, torrada, salgada",
+    "ENERGIA": 581,
+    "PROTEINA": "18,6",
+    "LIPIDEOS": "47,3",
+    "CARBOIDRATO": "29,5"
+  },
+  {
+    "DESCRICAO": "Castanha-de-caju, torrada, salgada",
+    "ENERGIA": 570,
+    "PROTEINA": "18,5",
+    "LIPIDEOS": "46,3",
+    "CARBOIDRATO": "29,1"
+  },
+  {
+    "DESCRICAO": "Castanha-do-Brasil, crua",
+    "ENERGIA": 643,
+    "PROTEINA": "14,5",
+    "LIPIDEOS": "63,5",
+    "CARBOIDRATO": "15,1"
+  },
+  {
+    "DESCRICAO": "Coco, cru",
+    "ENERGIA": 406,
+    "PROTEINA": "3,7",
+    "LIPIDEOS": 42,
+    "CARBOIDRATO": "10,4"
+  },
+  {
+    "DESCRICAO": "Coco,  verde, cru",
+    "ENERGIA": "*",
+    "PROTEINA": "*",
+    "LIPIDEOS": "*",
+    "CARBOIDRATO": "*"
+  },
+  {
+    "DESCRICAO": "Farinha, de mesocarpo de babaçu, crua",
+    "ENERGIA": 329,
+    "PROTEINA": "1,4",
+    "LIPIDEOS": "0,2",
+    "CARBOIDRATO": "79,2"
+  },
+  {
+    "DESCRICAO": "Gergelim, semente",
+    "ENERGIA": 584,
+    "PROTEINA": "21,2",
+    "LIPIDEOS": "50,4",
+    "CARBOIDRATO": "21,6"
+  },
+  {
+    "DESCRICAO": "Linhaça, semente",
+    "ENERGIA": 495,
+    "PROTEINA": "14,1",
+    "LIPIDEOS": "32,3",
+    "CARBOIDRATO": "43,3"
+  },
+  {
+    "DESCRICAO": "Pinhão, cozido",
+    "ENERGIA": 174,
+    "PROTEINA": 3,
+    "LIPIDEOS": "0,7",
+    "CARBOIDRATO": "43,9"
+  },
+  {
+    "DESCRICAO": "Pupunha, cozida",
+    "ENERGIA": 219,
+    "PROTEINA": "2,5",
+    "LIPIDEOS": "12,8",
+    "CARBOIDRATO": "29,6"
+  },
+  {
+    "DESCRICAO": "Noz, crua",
+    "ENERGIA": 620,
+    "PROTEINA": 14,
+    "LIPIDEOS": "59,4",
+    "CARBOIDRATO": "18,4"
+  }
+]
